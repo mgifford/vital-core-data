@@ -1,0 +1,145 @@
+{
+ "runId": "2026-12-02T06-01-18-881Z-64f4d0",
+ "week": "2026-W49",
+ "domain": "www.medicare.gov",
+ "canonical": {
+  "origin": "https://www.medicare.gov",
+  "configured": "https://www.medicare.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-02T06:01:21.769Z",
+ "scanned": [
+  "6cb9cb66545dc788",
+  "f75552f86a8b472f",
+  "2d6dbdd8e62f4730",
+  "b90ed09fb4eaac6c",
+  "b95f7b8d31841fc0",
+  "d621c174a5895082",
+  "ba6cb3244d9ae0b9",
+  "a524f0dd3973af5a",
+  "9e9d7236e0ec726f",
+  "a11c7e4ca5a98fa5",
+  "80ca09cd34c8aa04",
+  "4fe470ab2d79558b",
+  "912c5e3272f99d76",
+  "805c0ad5e9e9ab99",
+  "ca2f4010cbc36688",
+  "81123efc96b77261",
+  "7df76c03da438ed9",
+  "b95e01c2e72e780a",
+  "5a11209240e9b635",
+  "614db4573c974540",
+  "6be57abaf8e0180c",
+  "b26039a310e44f62",
+  "c3adeaeb08fd2a78",
+  "307a6cea37bbca37",
+  "91d255969df2d0fd",
+  "04222af15266b359",
+  "b3afeadc944bf1e0",
+  "0101df49f77437e5",
+  "0c12c4666f1d6a0d",
+  "e5c0f76ac27e5397",
+  "d96536ea3c7c7fdb",
+  "d5980abe32116c48",
+  "17b306079c25326a",
+  "45f9ec87c382804c",
+  "368b5b687719a102",
+  "c8e107fec3f74d62",
+  "8807df57988f9be7",
+  "32c332dd85b0b9d0",
+  "280abbe1d76a9b67",
+  "0fdf696ca52b5ec6",
+  "93dd7e554c65e861",
+  "752803b516c73f23",
+  "b34ca1a3ad2a3503",
+  "b4f7b46588d3c885",
+  "f672b0955528588a",
+  "0b181ef1eeee2bf8",
+  "223afe7ed463c727",
+  "5c3bf511afc2195b",
+  "8e89aa4bc580c143",
+  "f7de8bffd221debf",
+  "50cd4eb48efc2e8c"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 25,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 100
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 208,
+  "checked": 208,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://www.livantaqio.cms.gov/en",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/appeal-part-a-hospital-status-change"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 47,
+  "axe": 47,
+  "alfa": 17,
+  "plain-language": 21,
+  "resources": 47,
+  "images": 47,
+  "third-party": 10,
+  "link-check": 47,
+  "standards": 23,
+  "security": 5,
+  "sustainability": 5,
+  "lighthouse": 4,
+  "tech": 3,
+  "deprecated-html": 4,
+  "public-interest": 5
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 4,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-02T06:12:37.820Z"
+}
