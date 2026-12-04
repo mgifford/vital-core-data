@@ -1,0 +1,181 @@
+{
+ "runId": "2026-12-04T04-09-07-582Z-1f2cb1",
+ "week": "2026-W49",
+ "domain": "data.healthcare.gov",
+ "canonical": {
+  "origin": "https://data.healthcare.gov",
+  "configured": "https://data.healthcare.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-04T04:09:10.493Z",
+ "scanned": [
+  "49e26a43de33bd03",
+  "38ab80de274e577c",
+  "9d3dc7097fcaec9e",
+  "1bf027ae021ab11b",
+  "ff5ccb0c00afdee9",
+  "90bf545a09facb7e",
+  "d6cc29c874f9f4d8",
+  "abed83b4cefbfa1c",
+  "eba0c6a987b2f49f",
+  "244bb39ce4a8bfcd",
+  "78b48992f60b0837",
+  "9ec0caa1fca58b42",
+  "164f211f09b5baca",
+  "0993ef1eed17ff77",
+  "c8bc6757f53af6f0",
+  "067fd18656df1b68"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 100
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 105,
+  "checked": 105,
+  "brokenCount": 8,
+  "broken": [
+   {
+    "url": "https://data.healthcare.gov/whats-new",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://data.healthcare.gov/dataset/2226672d-d505-49ae-9853-1049b53722df?page=27",
+     "https://data.healthcare.gov/dataset/e8uy-7rnp?page=394",
+     "https://data.healthcare.gov/dataset/3thg-9i7f",
+     "https://data.healthcare.gov/dataset/e8uy-7rnp?page=330",
+     "https://data.healthcare.gov/dataset/3yfc-yz8a?page=4",
+     "https://data.healthcare.gov/dataset/e614aeb8-580e-4aae-9140-cf55b4a22180?page=5",
+     "https://data.healthcare.gov/dataset/gx5c-fhmw?page=3",
+     "https://data.healthcare.gov/dataset/5p3f-bhu4?page=2"
+    ]
+   },
+   {
+    "url": "https://www.cms.gov/About-CMS/Agency-Information/Aboutwebsite/Help.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://data.healthcare.gov/dataset/2226672d-d505-49ae-9853-1049b53722df?page=27",
+     "https://data.healthcare.gov/dataset/e8uy-7rnp?page=394",
+     "https://data.healthcare.gov/dataset/3thg-9i7f",
+     "https://data.healthcare.gov/dataset/e8uy-7rnp?page=330",
+     "https://data.healthcare.gov/dataset/3yfc-yz8a?page=4",
+     "https://data.healthcare.gov/dataset/e614aeb8-580e-4aae-9140-cf55b4a22180?page=5",
+     "https://data.healthcare.gov/dataset/gx5c-fhmw?page=3",
+     "https://data.healthcare.gov/dataset/5p3f-bhu4?page=2"
+    ]
+   },
+   {
+    "url": "https://data.healthcare.gov/page=2",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://data.healthcare.gov/dataset/gx5c-fhmw?page=3",
+     "https://data.healthcare.gov/dataset/5p3f-bhu4?page=2"
+    ]
+   },
+   {
+    "url": "https://data.healthcare.gov/page=3",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://data.healthcare.gov/dataset/gx5c-fhmw?page=3",
+     "https://data.healthcare.gov/dataset/5p3f-bhu4?page=2"
+    ]
+   },
+   {
+    "url": "https://data.healthcare.gov/page=4",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://data.healthcare.gov/dataset/gx5c-fhmw?page=3",
+     "https://data.healthcare.gov/dataset/5p3f-bhu4?page=2"
+    ]
+   },
+   {
+    "url": "https://data.healthcare.gov/page=5",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://data.healthcare.gov/dataset/5p3f-bhu4?page=2"
+    ]
+   },
+   {
+    "url": "https://data.healthcare.gov/page=7",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://data.healthcare.gov/dataset/5p3f-bhu4?page=2"
+    ]
+   },
+   {
+    "url": "https://data.healthcare.gov/page=6",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://data.healthcare.gov/dataset/5p3f-bhu4?page=2"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 9,
+  "axe": 8,
+  "alfa": 6,
+  "resources": 8,
+  "images": 8,
+  "link-check": 8,
+  "sustainability": 1,
+  "plain-language": 5,
+  "standards": 6,
+  "third-party": 3,
+  "lighthouse": 2,
+  "security": 1,
+  "public-interest": 1
+ },
+ "tally": {
+  "ok": 8,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 7,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-04T04:11:03.607Z"
+}
