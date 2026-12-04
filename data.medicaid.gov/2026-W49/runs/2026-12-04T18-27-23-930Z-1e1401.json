@@ -1,0 +1,170 @@
+{
+ "runId": "2026-12-04T18-27-23-930Z-1e1401",
+ "week": "2026-W49",
+ "domain": "data.medicaid.gov",
+ "canonical": {
+  "origin": "https://data.medicaid.gov",
+  "configured": "https://data.medicaid.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-04T18:27:24.537Z",
+ "scanned": [
+  "fae1723c2b2d9824",
+  "39375f64458cc2bd",
+  "2e512f98edb81060",
+  "4eb8a46f86192286",
+  "5e65c34fa9a37047",
+  "7f71b5e1de2a1a79",
+  "c3c0eb2055aaa3bb",
+  "ff95a6cec88c82af",
+  "428b35090566f945",
+  "093081fafbeab17b",
+  "79740a90fb914bb7",
+  "5b956c5ec5c223c1",
+  "e3b7887f4217b20a",
+  "0b86883ae780db11",
+  "5af92792e61a24e5",
+  "3745b40cf01e6389",
+  "b3e63dd0f02afc46",
+  "85ac536b6060c348",
+  "79a477aa096bf44b",
+  "5dd7864d02cbb4cc",
+  "6ce6cf044cbd1706",
+  "d2792256d4d58092",
+  "66b2921fc9b82fc1",
+  "4fedf9409fdf98f0"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 100
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 211,
+  "checked": 211,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://data.medicaid.gov/whats-new",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://data.medicaid.gov/dataset/8f7c327d-2add-5168-9837-6c55a6826f37?page=2",
+     "https://data.medicaid.gov/dataset/2e201fad-8bc8-51b2-b810-e14bb45dd65c",
+     "https://data.medicaid.gov/dataset/e02d3bb0-600d-5451-945f-978a8a511770?page=4",
+     "https://data.medicaid.gov/dataset/ed67e610-aed3-4bed-842f-e6044511dd64?page=5",
+     "https://data.medicaid.gov/dataset/156125e3-48b1-5d33-a5e5-9191a9588a66?page=2",
+     "https://data.medicaid.gov/dataset/1d3ffff8-2cf5-4cc9-a820-5879e957caa2?page=2",
+     "https://data.medicaid.gov/dataset/2b18f2f7-d0f3-5efe-afc4-4881fcbdf200?page=4",
+     "https://data.medicaid.gov/dataset/1c853fe0-28c0-43f9-a7ac-26d28c3633c2?page=3",
+     "https://data.medicaid.gov/dataset/4d7af295-2132-55a8-b40c-d6630061f3e8?page=5",
+     "https://data.medicaid.gov/dataset/4011579c-33ea-5741-a763-a2558d635561?page=4",
+     "https://data.medicaid.gov/datasets?keyword%5B0%5D=pharmacy&page=2",
+     "https://data.medicaid.gov/datasets?keyword%5B%5D=medicare",
+     "https://data.medicaid.gov/dataset/9dcfc4fd-2d71-55fc-bd59-7b7524186c88?page=47948",
+     "https://data.medicaid.gov/dataset/c21bff91-35f5-5333-9bf5-ffd895d96c6a?page=4",
+     "https://data.medicaid.gov/dataset/2aa0ed3d-6ef8-47a8-90b0-06b6d2fa3953?page=2",
+     "https://data.medicaid.gov/datasets?keyword%5B0%5D=Section+1915%28C%29+Waivers",
+     "https://data.medicaid.gov/dataset/17169c68-671e-5fc3-ae52-73c1dc97aafb?page=5"
+    ]
+   },
+   {
+    "url": "https://www.oig.hhs.gov/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://data.medicaid.gov/dataset/8f7c327d-2add-5168-9837-6c55a6826f37?page=2",
+     "https://data.medicaid.gov/dataset/2e201fad-8bc8-51b2-b810-e14bb45dd65c",
+     "https://data.medicaid.gov/dataset/e02d3bb0-600d-5451-945f-978a8a511770?page=4",
+     "https://data.medicaid.gov/dataset/ed67e610-aed3-4bed-842f-e6044511dd64?page=5",
+     "https://data.medicaid.gov/dataset/156125e3-48b1-5d33-a5e5-9191a9588a66?page=2",
+     "https://data.medicaid.gov/dataset/1d3ffff8-2cf5-4cc9-a820-5879e957caa2?page=2",
+     "https://data.medicaid.gov/dataset/2b18f2f7-d0f3-5efe-afc4-4881fcbdf200?page=4",
+     "https://data.medicaid.gov/dataset/1c853fe0-28c0-43f9-a7ac-26d28c3633c2?page=3",
+     "https://data.medicaid.gov/dataset/4d7af295-2132-55a8-b40c-d6630061f3e8?page=5",
+     "https://data.medicaid.gov/dataset/4011579c-33ea-5741-a763-a2558d635561?page=4",
+     "https://data.medicaid.gov/datasets?keyword%5B0%5D=pharmacy&page=2",
+     "https://data.medicaid.gov/datasets?keyword%5B%5D=medicare",
+     "https://data.medicaid.gov/dataset/9dcfc4fd-2d71-55fc-bd59-7b7524186c88?page=47948",
+     "https://data.medicaid.gov/dataset/c21bff91-35f5-5333-9bf5-ffd895d96c6a?page=4",
+     "https://data.medicaid.gov/dataset/2aa0ed3d-6ef8-47a8-90b0-06b6d2fa3953?page=2",
+     "https://data.medicaid.gov/datasets?keyword%5B0%5D=Section+1915%28C%29+Waivers",
+     "https://data.medicaid.gov/dataset/17169c68-671e-5fc3-ae52-73c1dc97aafb?page=5"
+    ]
+   },
+   {
+    "url": "https://data.medicaid.gov/page=2",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://data.medicaid.gov/dataset/1c853fe0-28c0-43f9-a7ac-26d28c3633c2?page=3"
+    ]
+   },
+   {
+    "url": "https://data.medicaid.gov/api/1/metastore/schemas/data-dictionary/items/8dd07005-0b37-49b5-b12f-9339a0ac7b5a/csv",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://data.medicaid.gov/dataset/4011579c-33ea-5741-a763-a2558d635561?page=4"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 17,
+  "axe": 17,
+  "plain-language": 10,
+  "resources": 17,
+  "images": 17,
+  "link-check": 17,
+  "alfa": 7,
+  "standards": 10,
+  "third-party": 1,
+  "deprecated-html": 1,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 17,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 7,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-04T18:30:17.384Z"
+}
