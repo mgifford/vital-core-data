@@ -1,0 +1,168 @@
+{
+ "runId": "2026-12-08T19-28-00-114Z-e1b2ac",
+ "week": "2026-W50",
+ "domain": "www.medicare.gov",
+ "canonical": {
+  "origin": "https://www.medicare.gov",
+  "configured": "https://www.medicare.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-08T19:28:02.625Z",
+ "scanned": [
+  "934af40206813d54",
+  "7fc3683817f4921b",
+  "fcb5b6bfc1fb4518",
+  "d74255182e84cd05",
+  "e781dcf041428e97",
+  "52c595579e64c66d",
+  "6d61b5d8c2c092b2",
+  "7965f7bac998e7f1",
+  "59ffd4cc9764eda5",
+  "d74a1fb7d0014eb6",
+  "021a0c772b3f1aa5",
+  "0c7073d917532352",
+  "6035786588373e7a",
+  "f7c8d72b1a6f5679",
+  "a05ad1f588b92224",
+  "a9fedc0d3d3a2fb2",
+  "a3141899653cebc5",
+  "b34ca1a3ad2a3503",
+  "8d9ebf559ec36914",
+  "fc8fbde253c9fb5f",
+  "8749e4987b00edec",
+  "6be57abaf8e0180c",
+  "86355b061899ee7a",
+  "96f63c87b5fddb13",
+  "1455b8929d69f415",
+  "2f64bc20b2788e7e",
+  "e29c42bde96ea066",
+  "cb84d56ec666a64a",
+  "033c2f9abc01ac28",
+  "1c3c3219707b23a7",
+  "b0ad72603d993e52",
+  "808869975660aeee",
+  "cd12da0338e2bd2b",
+  "35293273b7c43c40",
+  "e66459303f70a09a",
+  "614db4573c974540",
+  "3fdaca655d5eff0d",
+  "c76dc6c116b19e70",
+  "c85e76a8d1471de7",
+  "771e2ca238aa04a0",
+  "b69a850912681204",
+  "0341b1e44c982718",
+  "c189081cb52bd912",
+  "1faac9d8658ca066",
+  "357ca1d19dfde046",
+  "cb7e69a83cb26ce3",
+  "3e2acf313b24639e",
+  "73b51ba1aa011aa1",
+  "31995a8ca719d13e",
+  "ac9f440220cb55c3",
+  "95ca6141397dd3af",
+  "ab91d837cc45400e",
+  "0814d3ae1dd93101",
+  "ca2f4010cbc36688",
+  "a340ffdc3419f87c",
+  "3932b25a384edb13",
+  "ba1a251923974ac7",
+  "bc9ead1b1a3f5522",
+  "04222af15266b359",
+  "a280252e4115aa86",
+  "ecb43cd256ee6063",
+  "ab853d391689301f",
+  "9a6b78170c0cb6c6",
+  "6fe6240ff716763c",
+  "c8d596169f8a7eb2",
+  "1ff12c9fc2767254"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 25,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 100
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 319,
+  "checked": 319,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://www.medicaid.gov/about-us/beneficiary-resources/index.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.medicare.gov/coverage/mental-health-substance-use-disorder"
+    ]
+   },
+   {
+    "url": "https://www.ihs.gov/dbh/programs/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.medicare.gov/coverage/mental-health-substance-use-disorder"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 5,
+  "performance-resources": 63,
+  "axe": 63,
+  "plain-language": 35,
+  "resources": 63,
+  "images": 63,
+  "standards": 31,
+  "link-check": 63,
+  "alfa": 15,
+  "public-interest": 9,
+  "lighthouse": 8,
+  "third-party": 10,
+  "security": 3,
+  "tech": 4,
+  "deprecated-html": 5
+ },
+ "tally": {
+  "ok": 63,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 4,
+  "url_filtered": 0,
+  "non_html": 3,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-08T19:45:03.196Z"
+}
