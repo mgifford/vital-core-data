@@ -1,6 +1,6 @@
 {
  "domain": "data.medicaid.gov",
- "updatedAt": "2026-12-10T03:36:47.501Z",
+ "updatedAt": "2026-12-11T06:10:03.138Z",
  "links": {
   "https://data.medicaid.gov/whats-new": {
    "status": 404,
@@ -130,7 +130,8 @@
    "foundOn": [
     "https://data.medicaid.gov/dataset/8062e2f4-4c0a-41c9-8217-979468a80986?page=4",
     "https://data.medicaid.gov/dataset/8062e2f4-4c0a-41c9-8217-979468a80986?page=3",
-    "https://data.medicaid.gov/dataset/8062e2f4-4c0a-41c9-8217-979468a80986"
+    "https://data.medicaid.gov/dataset/8062e2f4-4c0a-41c9-8217-979468a80986",
+    "https://data.medicaid.gov/dataset/8062e2f4-4c0a-41c9-8217-979468a80986?page=2"
    ]
   },
   "https://data.medicaid.gov/page=2": {
@@ -256,7 +257,10 @@
     "https://data.medicaid.gov/dataset/f4d28f75-63e5-4198-857f-6621afb23808?page=5",
     "https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360?page=441",
     "https://data.medicaid.gov/dataset/161ff73f-ad00-4f2c-b9b5-d9761214f840?page=2",
-    "https://data.medicaid.gov/dataset/161ff73f-ad00-4f2c-b9b5-d9761214f840?page=408"
+    "https://data.medicaid.gov/dataset/161ff73f-ad00-4f2c-b9b5-d9761214f840?page=408",
+    "https://data.medicaid.gov/dataset/f4d28f75-63e5-4198-857f-6621afb23808?page=429",
+    "https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360?page=437",
+    "https://data.medicaid.gov/dataset/f4d28f75-63e5-4198-857f-6621afb23808"
    ]
   },
   "https://data.medicaid.gov/api/1/metastore/schemas/data-dictionary/items/0196a2a3-fb0f-48bb-b865-c4c9dc4a9f06/csv": {
@@ -691,7 +695,9 @@
    ],
    "weeksBroken": 25,
    "foundOn": [
-    "https://data.medicaid.gov/dataset/b5cdefdb-4031-575a-8bb4-8607fabf6cb3"
+    "https://data.medicaid.gov/dataset/b5cdefdb-4031-575a-8bb4-8607fabf6cb3",
+    "https://data.medicaid.gov/dataset/1e34c475-7147-5318-838f-a31ed3fcff9b",
+    "https://data.medicaid.gov/dataset/6982e042-595d-54a8-ab18-7e1b4f69f9ca"
    ]
   },
   "https://download.medicaid.gov/data/scorecard/3.9.9/20251118/measure_value.csv": {
@@ -949,7 +955,9 @@
    ],
    "weeksBroken": 19,
    "foundOn": [
-    "https://data.medicaid.gov/dataset/289182e5-44c8-4fcc-96c4-4af69be9863f"
+    "https://data.medicaid.gov/dataset/289182e5-44c8-4fcc-96c4-4af69be9863f",
+    "https://data.medicaid.gov/dataset/289182e5-44c8-4fcc-96c4-4af69be9863f?page=3",
+    "https://data.medicaid.gov/dataset/289182e5-44c8-4fcc-96c4-4af69be9863f?page=2"
    ]
   },
   "https://download.medicaid.gov/data/scorecard/0.3.58-test/20230728/VERSION.csv": {
@@ -1171,7 +1179,7 @@
    "status": 404,
    "reason": "HTTP 404",
    "firstSeen": "2026-W28",
-   "lastSeen": "2026-W47",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W28",
     "2026-W30",
@@ -1183,36 +1191,38 @@
     "2026-W44",
     "2026-W45",
     "2026-W46",
-    "2026-W47"
+    "2026-W47",
+    "2026-W50"
    ],
-   "weeksBroken": 11,
+   "weeksBroken": 12,
    "foundOn": [
     "https://data.medicaid.gov/dataset/6a5ca926-1f13-55c0-b970-66caa0f3be35"
    ]
   },
   "https://public.govdelivery.com/accounts/USCMSMEDICAID/subscriber/new": {
-   "status": 502,
-   "reason": "HTTP 502",
+   "status": 0,
+   "reason": "UND_ERR_CONNECT_TIMEOUT",
    "firstSeen": "2026-W34",
-   "lastSeen": "2026-W45",
+   "lastSeen": "2026-W50",
    "_weeks": [
     "2026-W34",
     "2026-W37",
     "2026-W42",
-    "2026-W45"
+    "2026-W45",
+    "2026-W50"
    ],
-   "weeksBroken": 4,
+   "weeksBroken": 5,
    "foundOn": [
-    "https://data.medicaid.gov/datasets?keyword%5B0%5D=National+Totals",
-    "https://data.medicaid.gov/dataset/5abea2e0-3f8e-4b49-a50d-d63d5fd9103c?page=160",
-    "https://data.medicaid.gov/dataset/9dcfc4fd-2d71-55fc-bd59-7b7524186c88?page=4772",
-    "https://data.medicaid.gov/datasets?keyword%5B0%5D=Program+Enrollment",
-    "https://data.medicaid.gov/dataset/ebcfc16f-8291-4c61-82a4-055846d72f3a?page=40",
-    "https://data.medicaid.gov/datasets?keyword%5B0%5D=Drug+Rebate+Program&page=14",
-    "https://data.medicaid.gov/dataset/1c6d8464-2cb2-4d91-80b1-7c56e3f74089?page=4",
-    "https://data.medicaid.gov/dataset/0563d88c-8fe5-42a8-9d69-f67fd21c0e91?page=3",
-    "https://data.medicaid.gov/dataset/26a6154a-3e36-58bd-aef3-6bcc465687c0",
-    "https://data.medicaid.gov/dataset/992936b2-2a72-5df6-a734-a56a8631b87a?page=5"
+    "https://data.medicaid.gov/datasets?page=8",
+    "https://data.medicaid.gov/dataset/c21bff91-35f5-5333-9bf5-ffd895d96c6a?page=2",
+    "https://data.medicaid.gov/dataset/95686929-a6a1-4d05-815a-bb6e3c003f32?page=4",
+    "https://data.medicaid.gov/dataset/fe676dcf-c49f-592c-a11c-2c0f3e9ab684?page=2",
+    "https://data.medicaid.gov/dataset/fa14a08c-6549-4c1d-a910-6a5c5df7314c?page=3",
+    "https://data.medicaid.gov/dataset/13793c80-067b-5cf9-a0aa-751c387a10d4",
+    "https://data.medicaid.gov/dataset/00505e90-f8ac-5921-b12f-5e23ba7ffcf3?page=4",
+    "https://data.medicaid.gov/dataset/9001e41d-13c2-589d-b62f-1712298c8c35?page=4",
+    "https://data.medicaid.gov/dataset/9dcfc4fd-2d71-55fc-bd59-7b7524186c88?page=4800",
+    "https://data.medicaid.gov/dataset/10012a8e-f16e-5acd-bc7e-209cb7aa94e2?page=2"
    ]
   },
   "https://www.medicaid.gov/medicaid/quality-of-care/performance-measurement/child-core-set/index.html": {
