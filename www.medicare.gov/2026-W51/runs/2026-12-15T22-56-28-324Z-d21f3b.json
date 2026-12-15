@@ -1,0 +1,168 @@
+{
+ "runId": "2026-12-15T22-56-28-324Z-d21f3b",
+ "week": "2026-W51",
+ "domain": "www.medicare.gov",
+ "canonical": {
+  "origin": "https://www.medicare.gov",
+  "configured": "https://www.medicare.gov",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-15T22:56:30.404Z",
+ "scanned": [
+  "3932b25a384edb13",
+  "a6422d0052d1d4e6",
+  "8807df57988f9be7",
+  "e51ebdf6a14b1508",
+  "0e6981c603b09a47",
+  "ec2f03690d4d612b",
+  "6d0471997eb01489",
+  "78fc03b0aeee4e2c",
+  "dc1973e6ffa95f1c",
+  "43551a008135d830",
+  "397647f48e2be271",
+  "08dbbfd1624b68b6",
+  "0341b1e44c982718",
+  "322078fbfad749b2",
+  "3fdaca655d5eff0d",
+  "98956a1fdf9bcd88",
+  "93248b326038fb11",
+  "de13e3072923274c",
+  "8005ebad9f75cc86",
+  "6d40b5996cd4fccc",
+  "443f6a4a13c01d4e",
+  "00c9846511a4acc3",
+  "c5f621ac31b3f6d6",
+  "d2424882c1a29694",
+  "f7de8bffd221debf",
+  "2d96fe114fd1f5cc",
+  "0bfcb7dd1a2c4acb",
+  "31b0207c1447c850",
+  "26d7cc5181301704",
+  "e5e7415d5b3d5491",
+  "23f3b58317c32a91",
+  "a3ecab3fabe215df",
+  "a524f0dd3973af5a",
+  "28313b06aadfb3ee",
+  "b790c5d4334273a0",
+  "389dca5201fb7833",
+  "f9e89127d2c001d3",
+  "af29e9259e817a5a",
+  "4a86497720db402a",
+  "b55d97df399d773e",
+  "4f1ab5e3d30b9328",
+  "83b9559e79f886e0",
+  "7926743cd21505ea",
+  "d74255182e84cd05",
+  "080779c2c22aa2e7",
+  "c87456398c23bc95",
+  "4ff532ed55c8d7e4",
+  "61e1987715a36fdc",
+  "8419732369d6faab",
+  "679af7d705e3effc",
+  "f5620571227d84b3",
+  "c76dc6c116b19e70",
+  "2a7a2dc118d5a4c1",
+  "86355c0bed371df8",
+  "8a2c8b12c98d3cb7",
+  "43f0e35dc3e8681c",
+  "7d4db9dccd0e95a0",
+  "58a799a5789831f0"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 25,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 100
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/mgifford/vital-core; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 251,
+  "checked": 251,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://www.eatright.org/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.medicare.gov/coverage/kidney-disease-education"
+    ]
+   },
+   {
+    "url": "https://www.livantaqio.cms.gov/en",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/fast-appeals"
+    ]
+   },
+   {
+    "url": "https://hhs-ecape-portal.entellitrak.com/etk-hhs-ecape-prod5-portal/login.request.do",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 54,
+  "axe": 54,
+  "plain-language": 28,
+  "resources": 54,
+  "images": 54,
+  "third-party": 10,
+  "lighthouse": 10,
+  "link-check": 54,
+  "standards": 30,
+  "public-interest": 5,
+  "alfa": 18,
+  "deprecated-html": 5,
+  "tech": 3,
+  "security": 3,
+  "sustainability": 5
+ },
+ "tally": {
+  "ok": 54,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 6,
+  "url_filtered": 0,
+  "non_html": 4,
+  "redirect": 8,
+  "error": 0
+ },
+ "finishedAt": "2026-12-15T23:14:23.487Z"
+}
