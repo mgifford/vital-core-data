@@ -1,7 +1,7 @@
 {
  "domain": "data.healthcare.gov",
  "week": "2026-W45",
- "generatedAt": "2026-11-19T11:01:23.879Z",
+ "generatedAt": "2026-12-21T21:18:24.720Z",
  "pagesScanned": 2575,
  "pagesAudited": 1607,
  "coverage": {
@@ -35925,6 +35925,169 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W45",
+  "previous_week": "2026-W44",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 1541,
+    "pages_succeeded": 1527,
+    "pages_scanned": 2440,
+    "pages_audited": 1527,
+    "blocked_pages": 0,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 1527,
+     "alfa": 742,
+     "plain-language": 751,
+     "deprecated-html": 140,
+     "resources": 1527,
+     "standards": 779,
+     "security": 166,
+     "lighthouse": 147,
+     "sustainability": 168,
+     "tech": 142
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 14
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 1621,
+    "pages_succeeded": 1607,
+    "pages_scanned": 2575,
+    "pages_audited": 1607,
+    "blocked_pages": 0,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 1607,
+     "alfa": 790,
+     "plain-language": 780,
+     "deprecated-html": 173,
+     "resources": 1607,
+     "standards": 827,
+     "security": 153,
+     "lighthouse": 130,
+     "sustainability": 167,
+     "tech": 157
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 14
+    },
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 10,
+    "sample": [
+     "https://data.healthcare.gov/dataset/AB-Registration-Completion-List/wb6u-x2ny/data?page=41479",
+     "https://data.healthcare.gov/dataset/AB-Registration-Completion-List/wb6u-x2ny/data?page=5",
+     "https://data.healthcare.gov/dataset/AB-Suspension-and-Termination-List/e8uy-7rnp/data?page=336",
+     "https://data.healthcare.gov/dataset/AB-Registration-Completion-List/wb6u-x2ny/data?page=39600",
+     "https://data.healthcare.gov/AB-NIPR-Health-Line-Of-Authority",
+     "https://data.healthcare.gov/dataset/AB-Registration-Completion-List/wb6u-x2ny/data?page=41974",
+     "https://data.healthcare.gov/dataset/AB-Registration-Completion-List/wb6u-x2ny/data?page=41648",
+     "https://data.healthcare.gov/dataset/AB-Suspension-and-Termination-List/e8uy-7rnp/data?page=5",
+     "https://data.healthcare.gov/dataset/AB-Registration-Completion-List/wb6u-x2ny/data?page=4",
+     "https://data.healthcare.gov/dataset/AB-Suspension-and-Termination-List/e8uy-7rnp/data?page=330"
+    ]
+   },
+   "new_urls": 145
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 1517,
+    "previous_completed": 1527,
+    "current_completed": 1607,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 0,
+      "current": 0,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 29,
+      "current": 29,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   },
+   "alfa": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 364,
+    "previous_completed": 742,
+    "current_completed": 790,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 37,
+      "current": 37,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 364,
+      "current": 364,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

@@ -1,7 +1,7 @@
 {
  "domain": "data.medicaid.gov",
  "week": "2026-W45",
- "generatedAt": "2026-11-19T11:01:48.724Z",
+ "generatedAt": "2026-12-21T21:18:57.279Z",
  "pagesScanned": 3405,
  "pagesAudited": 2703,
  "coverage": {
@@ -52125,6 +52125,170 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W45",
+  "previous_week": "2026-W44",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 2662,
+    "pages_succeeded": 2654,
+    "pages_scanned": 3357,
+    "pages_audited": 2654,
+    "blocked_pages": 0,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 2654,
+     "alfa": 1321,
+     "plain-language": 1281,
+     "deprecated-html": 283,
+     "resources": 2654,
+     "standards": 1316,
+     "security": 252,
+     "lighthouse": 275,
+     "sustainability": 269,
+     "tech": 285
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 3,
+     "504": 2
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 2707,
+    "pages_succeeded": 2703,
+    "pages_scanned": 3405,
+    "pages_audited": 2703,
+    "blocked_pages": 0,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 2703,
+     "alfa": 1365,
+     "plain-language": 1339,
+     "deprecated-html": 269,
+     "resources": 2703,
+     "standards": 1369,
+     "security": 264,
+     "lighthouse": 286,
+     "sustainability": 251,
+     "tech": 278
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 3
+    },
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 22,
+    "sample": [
+     "https://data.medicaid.gov/medicaid-chip-eligibility-enrollment-snapshot-data?page=37",
+     "https://data.medicaid.gov/dataset/ebcfc16f-8291-4c61-82a4-055846d72f3a/data?page=5",
+     "https://data.medicaid.gov/dataset/ebcfc16f-8291-4c61-82a4-055846d72f3a/data?page=40",
+     "https://data.medicaid.gov/medicaid-chip-eligibility-enrollment-snapshot-data?page=36",
+     "https://data.medicaid.gov/dataset/ebcfc16f-8291-4c61-82a4-055846d72f3a/data?page=4",
+     "https://data.medicaid.gov/eligibility-enrollment-snapshot-data?page=37",
+     "https://data.medicaid.gov/dataset/ebcfc16f-8291-4c61-82a4-055846d72f3a/data?conditions%5B0%5D%5Boperator%5D=%3D&conditions%5B0%5D%5Bproperty%5D=reporting_period&conditions%5B0%5D%5Bvalue%5D=202312",
+     "https://data.medicaid.gov/medicaid-chip-eligibility-enrollment-snapshot-data?page=5",
+     "https://data.medicaid.gov/home",
+     "https://data.medicaid.gov/dataset/ebcfc16f-8291-4c61-82a4-055846d72f3a/data?page=3"
+    ]
+   },
+   "new_urls": 70
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 2632,
+    "previous_completed": 2654,
+    "current_completed": 2703,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 0,
+      "current": 0,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 82,
+      "current": 87,
+      "delta": 5
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   },
+   "alfa": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 671,
+    "previous_completed": 1321,
+    "current_completed": 1365,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 37,
+      "current": 37,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 671,
+      "current": 671,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

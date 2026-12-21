@@ -1,7 +1,7 @@
 {
  "domain": "www.medicare.gov",
  "week": "2026-W45",
- "generatedAt": "2026-11-19T11:00:59.829Z",
+ "generatedAt": "2026-12-21T21:17:51.429Z",
  "pagesScanned": 1039,
  "pagesAudited": 983,
  "coverage": {
@@ -37051,6 +37051,180 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W45",
+  "previous_week": "2026-W44",
+  "coverage": {
+   "previous": {
+    "access_level": "partial",
+    "pages_attempted": 1976,
+    "pages_succeeded": 1825,
+    "pages_scanned": 2127,
+    "pages_audited": 1909,
+    "blocked_pages": 127,
+    "robots_skipped": 245,
+    "engine_completed": {
+     "axe": 1909,
+     "alfa": 460,
+     "plain-language": 926,
+     "deprecated-html": 186,
+     "resources": 1909,
+     "standards": 972,
+     "security": 183,
+     "lighthouse": 166,
+     "sustainability": 194,
+     "tech": 193
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 25
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 997,
+    "pages_succeeded": 983,
+    "pages_scanned": 1039,
+    "pages_audited": 983,
+    "blocked_pages": 0,
+    "robots_skipped": 102,
+    "engine_completed": {
+     "axe": 983,
+     "alfa": 240,
+     "plain-language": 487,
+     "deprecated-html": 89,
+     "resources": 983,
+     "standards": 521,
+     "security": 103,
+     "lighthouse": 101,
+     "sustainability": 94,
+     "tech": 93
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 14
+    },
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 1355,
+    "sample": [
+     "https://www.medicare.gov/sso/authorize?client_id=mct&Lang=es-mx&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fplan-compare%2Fsls-callback&relay=eyJsYW5nIjoiZW4ifQ%3D%3D",
+     "http://medicare.gov/publication-ordering/11377",
+     "https://medicare.gov/medical-equipment-suppliers/note-for-suppliers",
+     "https://medicare.gov/coverage/blood-sugar-control-solutions",
+     "http://medicare.gov/publication-ordering/11376-S",
+     "http://medicare.gov/basics/forms-publications-mailings/forms",
+     "https://medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits/wisconsin",
+     "http://medicare.gov/publication-ordering/12177-S",
+     "https://www.medicare.gov/my/premiums/dashboard?client_id=max&Lang=en-us&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy&relay=%2Fpremiums%2Fdashboard%3Fclient_id%3Dmax%26Lang%3Des-mx%26redirect_uri%3Dhttps%253A%252F%252Fwww.medicare.gov%252Fmy",
+     "https://medicare.gov/basics/forms-publications-mailings/mailings/signing-up/welcome-to-medicare-package"
+    ]
+   },
+   "new_urls": 267
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 687,
+    "previous_completed": 1909,
+    "current_completed": 983,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 2,
+      "current": 2,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 540,
+      "current": 565,
+      "delta": 25
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": [
+      {
+       "id": "region",
+       "pagesBefore": 538,
+       "pagesAfter": 564
+      },
+      {
+       "id": "landmark-one-main",
+       "pagesBefore": 10,
+       "pagesAfter": 29
+      }
+     ]
+    }
+   },
+   "alfa": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 40,
+    "previous_completed": 460,
+    "current_completed": 240,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 53,
+      "current": 53,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 40,
+      "current": 40,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

@@ -1,7 +1,7 @@
 {
  "domain": "openpaymentsdata.cms.gov",
  "week": "2026-W45",
- "generatedAt": "2026-11-18T20:54:28.169Z",
+ "generatedAt": "2026-12-21T21:18:29.867Z",
  "pagesScanned": 379,
  "pagesAudited": 225,
  "coverage": {
@@ -10522,6 +10522,160 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W45",
+  "previous_week": "2026-W44",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 248,
+    "pages_succeeded": 225,
+    "pages_scanned": 379,
+    "pages_audited": 225,
+    "blocked_pages": 0,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 225,
+     "alfa": 113,
+     "plain-language": 103,
+     "deprecated-html": 14,
+     "resources": 225,
+     "standards": 92,
+     "security": 20,
+     "lighthouse": 0,
+     "sustainability": 29,
+     "tech": 24
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 23
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 248,
+    "pages_succeeded": 225,
+    "pages_scanned": 379,
+    "pages_audited": 225,
+    "blocked_pages": 0,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 225,
+     "alfa": 106,
+     "plain-language": 112,
+     "deprecated-html": 21,
+     "resources": 225,
+     "standards": 112,
+     "security": 27,
+     "lighthouse": 0,
+     "sustainability": 15,
+     "tech": 22
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 23
+    },
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 1,
+    "sample": [
+     "https://openpaymentsdata.cms.gov/dataset/f003634c-c103-568f-876c-73017fa83be0?page=218760"
+    ]
+   },
+   "new_urls": 1
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 225,
+    "previous_completed": 225,
+    "current_completed": 225,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 0,
+      "current": 0,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 53,
+      "current": 53,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   },
+   "alfa": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 58,
+    "previous_completed": 113,
+    "current_completed": 106,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 73,
+      "current": 73,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 58,
+      "current": 58,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

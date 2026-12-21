@@ -1,7 +1,7 @@
 {
  "domain": "www.medicare.gov",
  "week": "2026-W48",
- "generatedAt": "2026-11-25T21:59:35.880Z",
+ "generatedAt": "2026-12-21T21:17:52.027Z",
  "pagesScanned": 1242,
  "pagesAudited": 1184,
  "coverage": {
@@ -43485,6 +43485,166 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W48",
+  "previous_week": "2026-W47",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 1180,
+    "pages_succeeded": 1165,
+    "pages_scanned": 1222,
+    "pages_audited": 1165,
+    "blocked_pages": 0,
+    "robots_skipped": 102,
+    "engine_completed": {
+     "axe": 1165,
+     "alfa": 317,
+     "plain-language": 587,
+     "deprecated-html": 92,
+     "resources": 1165,
+     "standards": 552,
+     "security": 115,
+     "lighthouse": 128,
+     "sustainability": 112,
+     "tech": 118
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 15
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 1179,
+    "pages_succeeded": 1164,
+    "pages_scanned": 1242,
+    "pages_audited": 1184,
+    "blocked_pages": 0,
+    "robots_skipped": 98,
+    "engine_completed": {
+     "axe": 1184,
+     "alfa": 304,
+     "plain-language": 594,
+     "deprecated-html": 124,
+     "resources": 1184,
+     "standards": 601,
+     "security": 111,
+     "lighthouse": 119,
+     "sustainability": 131,
+     "tech": 111
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 16
+    },
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 3,
+    "sample": [
+     "https://www.medicare.gov/my/maintenance",
+     "https://www.medicare.gov/care-compare?guidedSearch=NursingHome",
+     "https://www.medicare.gov/care-compare?guidedSearch=Hospice"
+    ]
+   },
+   "new_urls": 23
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 1161,
+    "previous_completed": 1165,
+    "current_completed": 1184,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 2,
+      "current": 2,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 601,
+      "current": 600,
+      "delta": -1
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [
+      "skip-link"
+     ],
+     "changed": []
+    }
+   },
+   "alfa": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 79,
+    "previous_completed": 317,
+    "current_completed": 304,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 15,
+      "current": 15,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 79,
+      "current": 79,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [
+      "sia-r18"
+     ],
+     "changed": []
+    }
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

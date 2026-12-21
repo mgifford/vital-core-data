@@ -1,7 +1,7 @@
 {
  "domain": "www.cdc.gov",
  "week": "2026-W45",
- "generatedAt": "2026-11-19T11:01:30.940Z",
+ "generatedAt": "2026-12-21T21:18:36.051Z",
  "pagesScanned": 3183,
  "pagesAudited": 2650,
  "coverage": {
@@ -185980,6 +185980,155 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W45",
+  "previous_week": "2026-W44",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 3282,
+    "pages_succeeded": 2907,
+    "pages_scanned": 3332,
+    "pages_audited": 2907,
+    "blocked_pages": 31,
+    "robots_skipped": 1,
+    "engine_completed": {
+     "axe": 2907,
+     "alfa": 731,
+     "plain-language": 1449,
+     "deprecated-html": 307,
+     "resources": 2907,
+     "standards": 1456,
+     "security": 296,
+     "lighthouse": 278,
+     "sustainability": 319,
+     "tech": 304
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "400": 1,
+     "404": 339
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 3103,
+    "pages_succeeded": 2650,
+    "pages_scanned": 3183,
+    "pages_audited": 2650,
+    "blocked_pages": 15,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 2650,
+     "alfa": 665,
+     "plain-language": 1338,
+     "deprecated-html": 239,
+     "resources": 2650,
+     "standards": 1279,
+     "security": 281,
+     "lighthouse": 264,
+     "sustainability": 323,
+     "tech": 262
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 438
+    },
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 3328,
+    "sample": [
+     "http://www.cdc.gov/tobacco/about/cigarettes-and-cancer.html",
+     "https://%5C%5C%5C%5Ccdc.gov%5C%5Cproject%5C%5COPHSS_CSELS_DPHID_MMWR_OD_Editors%5C%5CMMWR-WE%5C%5Cxxx%20-%20AUGUST%2021%5C%5CRoundtable%5C%5Cvqf8@cdc.gov/pandemic-flu/php/monitoring/irat-virus-summaries.html",
+     "http://www.cdc.gov/brfss/annual_data/2022/summary_matrix_22.html",
+     "http://www.cdc.gov/mmwr/preview/mmwrhtml/mm5004a5.htm",
+     "https://www.cdc.gov/sti/php/sti-program-resources/space-tool.html",
+     "https://%5C%5C%5C%5Ccdc.gov%5C%5Cproject%5C%5COPHSS_CSELS_DPHID_MMWR_OD_Editors%5C%5CMMWR-WE%5C%5Cxxx%20-%20AUGUST%2021%5C%5CRoundtable%5C%5Cvqf8@cdc.gov/cardiovascular-resources/data-research/facts-stats/table-3-health-systems-data-and-reporting-tools.html",
+     "http://www.cdc.gov/PCD/issues/2010/may/cover.htm",
+     "https://www.cdc.gov/niosh/publications/numbered/2008-109.html",
+     "https://%5C%5C%5C%5Ccdc.gov%5C%5Cproject%5C%5COPHSS_CSELS_DPHID_MMWR_OD_Editors%5C%5CMMWR-WE%5C%5Cxxx%20-%20AUGUST%2021%5C%5CRoundtable%5C%5Cvqf8@cdc.gov/media/releases/2026/2026-cdc-acts-on-presidential-memorandum-to-update-childhood-immunization-schedule.html",
+     "https://www.cdc.gov/mmwr/volumes/70/wr/mm7020a3.htm?s_cid=mm7020a3_w"
+    ]
+   },
+   "new_urls": 3179
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 4,
+    "previous_completed": 2907,
+    "current_completed": 2650,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 5,
+      "current": 5,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 4,
+      "current": 4,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   },
+   "alfa": {
+    "status": "not_comparable",
+    "reason": "no_matched_pages",
+    "matched_pages": 0,
+    "previous_completed": 731,
+    "current_completed": 665,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": null,
+    "rule_changes": null
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

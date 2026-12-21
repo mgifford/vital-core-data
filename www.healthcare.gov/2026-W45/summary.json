@@ -1,7 +1,7 @@
 {
  "domain": "www.healthcare.gov",
  "week": "2026-W45",
- "generatedAt": "2026-11-19T11:01:52.153Z",
+ "generatedAt": "2026-12-21T21:19:04.025Z",
  "pagesScanned": 554,
  "pagesAudited": 554,
  "coverage": {
@@ -30308,6 +30308,167 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W45",
+  "previous_week": "2026-W44",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 1141,
+    "pages_succeeded": 1139,
+    "pages_scanned": 1141,
+    "pages_audited": 1139,
+    "blocked_pages": 0,
+    "robots_skipped": 11,
+    "engine_completed": {
+     "axe": 1139,
+     "alfa": 572,
+     "plain-language": 577,
+     "deprecated-html": 130,
+     "resources": 1139,
+     "standards": 553,
+     "security": 119,
+     "lighthouse": 105,
+     "sustainability": 126,
+     "tech": 117
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 2
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 554,
+    "pages_succeeded": 554,
+    "pages_scanned": 554,
+    "pages_audited": 554,
+    "blocked_pages": 0,
+    "robots_skipped": 8,
+    "engine_completed": {
+     "axe": 554,
+     "alfa": 285,
+     "plain-language": 301,
+     "deprecated-html": 63,
+     "resources": 554,
+     "standards": 297,
+     "security": 59,
+     "lighthouse": 48,
+     "sustainability": 52,
+     "tech": 53
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {},
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 588,
+    "sample": [
+     "https://healthcare.gov/glossary/tax-filing-requirement",
+     "https://www.healthcare.gov/small-businesses/health-care-law-and-businesses/how-aca-affects-businesses",
+     "https://healthcare.gov/glossary/medical-loss-ratio-mlr",
+     "https://healthcare.gov/glossary/state-continuation-coverage",
+     "https://healthcare.gov/quality-ratings",
+     "https://healthcare.gov/glossary/plan-id",
+     "https://healthcare.gov/high-deductible-health-plan",
+     "https://healthcare.gov/glossary/exchange",
+     "https://healthcare.gov/lower-costs",
+     "https://healthcare.gov/taxes-2019/no-health-coverage"
+    ]
+   },
+   "new_urls": 1
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 553,
+    "previous_completed": 1139,
+    "current_completed": 554,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 1,
+      "current": 1,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 536,
+      "current": 535,
+      "delta": -1
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   },
+   "alfa": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 156,
+    "previous_completed": 572,
+    "current_completed": 285,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 49,
+      "current": 49,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 156,
+      "current": 156,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

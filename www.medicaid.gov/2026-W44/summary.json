@@ -1,7 +1,7 @@
 {
  "domain": "www.medicaid.gov",
  "week": "2026-W44",
- "generatedAt": "2026-11-19T11:01:08.853Z",
+ "generatedAt": "2026-12-21T21:18:04.450Z",
  "pagesScanned": 7196,
  "pagesAudited": 6469,
  "coverage": {
@@ -203518,6 +203518,121 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W44",
+  "previous_week": "2026-W43",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 7165,
+    "pages_succeeded": 6719,
+    "pages_scanned": 7186,
+    "pages_audited": 6719,
+    "blocked_pages": 443,
+    "robots_skipped": 14,
+    "engine_completed": {
+     "axe": 6719,
+     "alfa": 3269,
+     "resources": 6719,
+     "standards": 3327,
+     "lighthouse": 675,
+     "plain-language": 3426,
+     "deprecated-html": 675,
+     "security": 653,
+     "tech": 680,
+     "sustainability": 665
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "resources": 0,
+     "standards": 0,
+     "lighthouse": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "security": 0,
+     "tech": 0,
+     "sustainability": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 3
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 7181,
+    "pages_succeeded": 6469,
+    "pages_scanned": 7196,
+    "pages_audited": 6469,
+    "blocked_pages": 710,
+    "robots_skipped": 3,
+    "engine_completed": {
+     "axe": 6469,
+     "alfa": 3242,
+     "plain-language": 3203,
+     "deprecated-html": 603,
+     "resources": 6469,
+     "standards": 3254,
+     "security": 634,
+     "lighthouse": 664,
+     "sustainability": 660,
+     "tech": 628
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 2
+    },
+    "connection_error": null
+   },
+   "missing_urls": null,
+   "new_urls": null
+  },
+  "engines": {
+   "axe": {
+    "status": "not_comparable",
+    "reason": "page_detail_unavailable",
+    "matched_pages": 0,
+    "previous_completed": 0,
+    "current_completed": 6469,
+    "previous_versions": [],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "unknown",
+    "metrics": null,
+    "rule_changes": null
+   },
+   "alfa": {
+    "status": "not_comparable",
+    "reason": "page_detail_unavailable",
+    "matched_pages": 0,
+    "previous_completed": 0,
+    "current_completed": 3242,
+    "previous_versions": [],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "unknown",
+    "metrics": null,
+    "rule_changes": null
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

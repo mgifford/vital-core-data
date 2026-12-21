@@ -1,13 +1,13 @@
 {
  "domain": "data.cms.gov",
  "week": "2026-W46",
- "generatedAt": "2026-11-19T11:01:43.594Z",
+ "generatedAt": "2026-12-21T21:18:51.214Z",
  "pagesScanned": 3356,
  "pagesAudited": 2672,
  "coverage": {
   "axe": 2672,
   "resources": 2672,
-  "alfa": 1329,
+  "alfa": 1326,
   "plain-language": 1346,
   "tech": 264,
   "deprecated-html": 256,
@@ -108273,6 +108273,166 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W46",
+  "previous_week": "2026-W45",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 2855,
+    "pages_succeeded": 2640,
+    "pages_scanned": 3285,
+    "pages_audited": 2639,
+    "blocked_pages": 0,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 2639,
+     "alfa": 1312,
+     "plain-language": 1341,
+     "deprecated-html": 273,
+     "resources": 2639,
+     "standards": 1304,
+     "security": 281,
+     "lighthouse": 266,
+     "sustainability": 277,
+     "tech": 270
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 215
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 2901,
+    "pages_succeeded": 2672,
+    "pages_scanned": 3356,
+    "pages_audited": 2672,
+    "blocked_pages": 0,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 2672,
+     "alfa": 1326,
+     "plain-language": 1346,
+     "deprecated-html": 256,
+     "resources": 2672,
+     "standards": 1340,
+     "security": 261,
+     "lighthouse": 263,
+     "sustainability": 276,
+     "tech": 264
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 3,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {
+     "alfa": {
+      "page-too-large": 3
+     }
+    },
+    "error_statuses": {
+     "404": 229
+    },
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 3,
+    "sample": [
+     "https://data.cms.gov/medicare-chronic-conditions",
+     "https://data.cms.gov/covid-19/medicare-covid-19-hospitalization-trends/data",
+     "https://data.cms.gov/covid-19"
+    ]
+   },
+   "new_urls": 74
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 2636,
+    "previous_completed": 2639,
+    "current_completed": 2672,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 2,
+      "current": 2,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 1619,
+      "current": 1617,
+      "delta": -2
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   },
+   "alfa": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 646,
+    "previous_completed": 1312,
+    "current_completed": 1326,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 59,
+      "current": 59,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 646,
+      "current": 646,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

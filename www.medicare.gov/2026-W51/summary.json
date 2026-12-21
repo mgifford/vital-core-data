@@ -1,7 +1,7 @@
 {
  "domain": "www.medicare.gov",
  "week": "2026-W51",
- "generatedAt": "2026-12-16T06:07:32.410Z",
+ "generatedAt": "2026-12-21T21:17:52.823Z",
  "pagesScanned": 1255,
  "pagesAudited": 1197,
  "coverage": {
@@ -54055,6 +54055,162 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W51",
+  "previous_week": "2026-W50",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 1214,
+    "pages_succeeded": 1198,
+    "pages_scanned": 1256,
+    "pages_audited": 1198,
+    "blocked_pages": 0,
+    "robots_skipped": 102,
+    "engine_completed": {
+     "axe": 1198,
+     "alfa": 280,
+     "plain-language": 612,
+     "deprecated-html": 115,
+     "resources": 1198,
+     "standards": 600,
+     "security": 110,
+     "lighthouse": 115,
+     "sustainability": 131,
+     "tech": 111
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 16
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 1213,
+    "pages_succeeded": 1197,
+    "pages_scanned": 1255,
+    "pages_audited": 1197,
+    "blocked_pages": 0,
+    "robots_skipped": 102,
+    "engine_completed": {
+     "axe": 1197,
+     "alfa": 309,
+     "plain-language": 625,
+     "deprecated-html": 124,
+     "resources": 1197,
+     "standards": 589,
+     "security": 126,
+     "lighthouse": 129,
+     "sustainability": 124,
+     "tech": 98
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 16
+    },
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 3,
+    "sample": [
+     "https://www.medicare.gov/my/account-settings?client_id=max&client_id=max&client_id=max&client_id=max&client_id=max&client_id=max&client_id=max&Lang=en-us&Lang=en-us&Lang=en-us&Lang=en-us&Lang=en-us&Lang=en-us&Lang=es-mx&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy",
+     "https://www.medicare.gov/my/download-my-data",
+     "https://www.medicare.gov/my/claims?client_id=max&client_id=max&client_id=max&client_id=max&dateRange=last36Months&Lang=en-us&Lang=en-us&Lang=en-us&Lang=es-mx&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy&sortBy=claim_from_date"
+    ]
+   },
+   "new_urls": 2
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 1195,
+    "previous_completed": 1198,
+    "current_completed": 1197,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 2,
+      "current": 2,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 606,
+      "current": 606,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   },
+   "alfa": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 77,
+    "previous_completed": 280,
+    "current_completed": 309,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 15,
+      "current": 15,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 77,
+      "current": 77,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

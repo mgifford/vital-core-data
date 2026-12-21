@@ -1,7 +1,7 @@
 {
  "domain": "data.healthcare.gov",
  "week": "2026-W46",
- "generatedAt": "2026-11-19T11:01:24.008Z",
+ "generatedAt": "2026-12-21T21:18:25.193Z",
  "pagesScanned": 2604,
  "pagesAudited": 1613,
  "coverage": {
@@ -41138,6 +41138,169 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W46",
+  "previous_week": "2026-W45",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 1621,
+    "pages_succeeded": 1607,
+    "pages_scanned": 2575,
+    "pages_audited": 1607,
+    "blocked_pages": 0,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 1607,
+     "alfa": 790,
+     "plain-language": 780,
+     "deprecated-html": 173,
+     "resources": 1607,
+     "standards": 827,
+     "security": 153,
+     "lighthouse": 130,
+     "sustainability": 167,
+     "tech": 157
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 14
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 1627,
+    "pages_succeeded": 1613,
+    "pages_scanned": 2604,
+    "pages_audited": 1613,
+    "blocked_pages": 0,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 1613,
+     "alfa": 817,
+     "plain-language": 830,
+     "deprecated-html": 177,
+     "resources": 1613,
+     "standards": 805,
+     "security": 173,
+     "lighthouse": 159,
+     "sustainability": 153,
+     "tech": 142
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 14
+    },
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 14,
+    "sample": [
+     "https://data.healthcare.gov/dataset/AB-Suspension-and-Termination-List/e8uy-7rnp/data?page=4",
+     "https://data.healthcare.gov/dataset/AB-Suspension-and-Termination-List/e8uy-7rnp/data?page=335",
+     "https://data.healthcare.gov/dataset/AB-Registration-Completion-List/wb6u-x2ny/data",
+     "https://data.healthcare.gov/dataset/AB-Registration-Completion-List/wb6u-x2ny/data?page=42441",
+     "https://data.healthcare.gov/dataset/AB-Suspension-and-Termination-List/e8uy-7rnp/data?page=2",
+     "https://data.healthcare.gov/home",
+     "https://data.healthcare.gov/dataset/AB-Registration-Completion-List/wb6u-x2ny/data?page=40140",
+     "https://data.healthcare.gov/dataset/AB-Registration-Completion-List/wb6u-x2ny/data?page=41943",
+     "https://data.healthcare.gov/dataset/AB-Registration-Completion-List/wb6u-x2ny/data?page=3",
+     "https://data.healthcare.gov/stories/s/Agent-Broker-Registration-and-Termination-List-Lan/a7nc-mrxa"
+    ]
+   },
+   "new_urls": 43
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 1593,
+    "previous_completed": 1607,
+    "current_completed": 1613,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 0,
+      "current": 0,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 30,
+      "current": 30,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   },
+   "alfa": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 394,
+    "previous_completed": 790,
+    "current_completed": 817,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 37,
+      "current": 37,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 394,
+      "current": 394,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

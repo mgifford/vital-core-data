@@ -1,7 +1,7 @@
 {
  "domain": "openpaymentsdata.cms.gov",
  "week": "2026-W44",
- "generatedAt": "2026-11-18T20:54:28.135Z",
+ "generatedAt": "2026-12-21T21:18:29.838Z",
  "pagesScanned": 379,
  "pagesAudited": 225,
  "coverage": {
@@ -10934,6 +10934,119 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W44",
+  "previous_week": "2026-W43",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 252,
+    "pages_succeeded": 225,
+    "pages_scanned": 327,
+    "pages_audited": 225,
+    "blocked_pages": 0,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 225,
+     "plain-language": 111,
+     "resources": 225,
+     "alfa": 122,
+     "standards": 114,
+     "sustainability": 18,
+     "deprecated-html": 16,
+     "tech": 29,
+     "security": 30
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "plain-language": 0,
+     "resources": 0,
+     "alfa": 0,
+     "standards": 0,
+     "sustainability": 0,
+     "deprecated-html": 0,
+     "tech": 0,
+     "security": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 23
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 248,
+    "pages_succeeded": 225,
+    "pages_scanned": 379,
+    "pages_audited": 225,
+    "blocked_pages": 0,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 225,
+     "alfa": 113,
+     "plain-language": 103,
+     "deprecated-html": 14,
+     "resources": 225,
+     "standards": 92,
+     "security": 20,
+     "lighthouse": 0,
+     "sustainability": 29,
+     "tech": 24
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 23
+    },
+    "connection_error": null
+   },
+   "missing_urls": null,
+   "new_urls": null
+  },
+  "engines": {
+   "axe": {
+    "status": "not_comparable",
+    "reason": "page_detail_unavailable",
+    "matched_pages": 0,
+    "previous_completed": 0,
+    "current_completed": 225,
+    "previous_versions": [],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "unknown",
+    "metrics": null,
+    "rule_changes": null
+   },
+   "alfa": {
+    "status": "not_comparable",
+    "reason": "page_detail_unavailable",
+    "matched_pages": 0,
+    "previous_completed": 0,
+    "current_completed": 113,
+    "previous_versions": [],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "unknown",
+    "metrics": null,
+    "rule_changes": null
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

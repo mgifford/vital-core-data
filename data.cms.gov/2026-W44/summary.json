@@ -1,7 +1,7 @@
 {
  "domain": "data.cms.gov",
  "week": "2026-W44",
- "generatedAt": "2026-11-19T11:01:42.493Z",
+ "generatedAt": "2026-12-21T21:18:49.643Z",
  "pagesScanned": 3282,
  "pagesAudited": 2637,
  "coverage": {
@@ -99532,6 +99532,123 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W44",
+  "previous_week": "2026-W43",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 2969,
+    "pages_succeeded": 2601,
+    "pages_scanned": 3183,
+    "pages_audited": 2588,
+    "blocked_pages": 0,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 2588,
+     "alfa": 1294,
+     "resources": 2588,
+     "standards": 1314,
+     "deprecated-html": 257,
+     "plain-language": 1314,
+     "security": 245,
+     "lighthouse": 241,
+     "sustainability": 274,
+     "tech": 276
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "resources": 0,
+     "standards": 0,
+     "deprecated-html": 0,
+     "plain-language": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "400": 11,
+     "404": 189,
+     "503": 27
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 2843,
+    "pages_succeeded": 2637,
+    "pages_scanned": 3282,
+    "pages_audited": 2637,
+    "blocked_pages": 1,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 2637,
+     "alfa": 1312,
+     "plain-language": 1346,
+     "deprecated-html": 255,
+     "resources": 2637,
+     "standards": 1307,
+     "security": 246,
+     "lighthouse": 252,
+     "sustainability": 308,
+     "tech": 266
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 205
+    },
+    "connection_error": null
+   },
+   "missing_urls": null,
+   "new_urls": null
+  },
+  "engines": {
+   "axe": {
+    "status": "not_comparable",
+    "reason": "page_detail_unavailable",
+    "matched_pages": 0,
+    "previous_completed": 0,
+    "current_completed": 2637,
+    "previous_versions": [],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "unknown",
+    "metrics": null,
+    "rule_changes": null
+   },
+   "alfa": {
+    "status": "not_comparable",
+    "reason": "page_detail_unavailable",
+    "matched_pages": 0,
+    "previous_completed": 0,
+    "current_completed": 1312,
+    "previous_versions": [],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "unknown",
+    "metrics": null,
+    "rule_changes": null
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

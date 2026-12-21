@@ -1,12 +1,12 @@
 {
  "domain": "data.medicaid.gov",
  "week": "2026-W51",
- "generatedAt": "2026-12-15T10:20:45.454Z",
+ "generatedAt": "2026-12-21T21:18:59.171Z",
  "pagesScanned": 605,
  "pagesAudited": 474,
  "coverage": {
   "axe": 474,
-  "alfa": 244,
+  "alfa": 242,
   "plain-language": 242,
   "resources": 474,
   "lighthouse": 45,
@@ -17243,6 +17243,175 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W51",
+  "previous_week": "2026-W50",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 2763,
+    "pages_succeeded": 2760,
+    "pages_scanned": 3467,
+    "pages_audited": 2760,
+    "blocked_pages": 0,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 2760,
+     "alfa": 1382,
+     "plain-language": 1356,
+     "deprecated-html": 290,
+     "resources": 2760,
+     "standards": 1356,
+     "security": 266,
+     "lighthouse": 280,
+     "sustainability": 276,
+     "tech": 273
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 10,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {
+     "alfa": {
+      "page-too-large": 10
+     }
+    },
+    "error_statuses": {
+     "404": 3
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 479,
+    "pages_succeeded": 474,
+    "pages_scanned": 605,
+    "pages_audited": 474,
+    "blocked_pages": 5,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 474,
+     "alfa": 242,
+     "plain-language": 242,
+     "deprecated-html": 42,
+     "resources": 474,
+     "standards": 231,
+     "security": 35,
+     "lighthouse": 45,
+     "sustainability": 56,
+     "tech": 37
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 2,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {
+     "alfa": {
+      "page-too-large": 2
+     }
+    },
+    "error_statuses": {},
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 2864,
+    "sample": [
+     "https://data.medicaid.gov/dataset/158a1baa-5506-400a-8ec3-97756f0b0536?page=210688",
+     "https://data.medicaid.gov/sites/default/files/uploaded_resources/2022-child-and-adult-health-care-quality-measures_0.csv",
+     "https://data.medicaid.gov/dataset/161ff73f-ad00-4f2c-b9b5-d9761214f840?page=5",
+     "https://data.medicaid.gov/dataset/2fed5758-5fd6-5dbb-8f92-34b3a0c3c8dd?page=2",
+     "https://data.medicaid.gov/api/1/metastore/schemas/dataset/items/34d677c8-e62a-589b-b48e-0b33bc126271/docs",
+     "https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360?page=437",
+     "https://data.medicaid.gov/api/1/metastore/schemas/dataset/items/842c5980-37e0-5a3f-989d-a54b60436d34/docs",
+     "https://data.medicaid.gov/dataset/094de49c-13c3-437c-8419-af9ad3862666?page=3",
+     "https://data.medicaid.gov/api/1/metastore/schemas/dataset/items/156125e3-48b1-5d33-a5e5-9191a9588a66/docs",
+     "https://data.medicaid.gov/dataset/d9fb4ebc-7ff5-5376-ae96-f7d08c294929?page=3"
+    ]
+   },
+   "new_urls": 2
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 473,
+    "previous_completed": 2760,
+    "current_completed": 474,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 0,
+      "current": 0,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 16,
+      "current": 16,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   },
+   "alfa": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 118,
+    "previous_completed": 1382,
+    "current_completed": 242,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 37,
+      "current": 37,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 118,
+      "current": 118,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

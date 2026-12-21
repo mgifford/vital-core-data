@@ -1,7 +1,7 @@
 {
  "domain": "www.cdc.gov",
  "week": "2026-W46",
- "generatedAt": "2026-11-19T11:01:31.824Z",
+ "generatedAt": "2026-12-21T21:18:36.669Z",
  "pagesScanned": 3205,
  "pagesAudited": 2693,
  "coverage": {
@@ -11,7 +11,7 @@
   "plain-language": 1332,
   "standards": 1361,
   "sustainability": 310,
-  "alfa": 694,
+  "alfa": 689,
   "security": 289,
   "lighthouse": 246,
   "deprecated-html": 252
@@ -185564,6 +185564,159 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W46",
+  "previous_week": "2026-W45",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 3103,
+    "pages_succeeded": 2650,
+    "pages_scanned": 3183,
+    "pages_audited": 2650,
+    "blocked_pages": 15,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 2650,
+     "alfa": 665,
+     "plain-language": 1338,
+     "deprecated-html": 239,
+     "resources": 2650,
+     "standards": 1279,
+     "security": 281,
+     "lighthouse": 264,
+     "sustainability": 323,
+     "tech": 262
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 438
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 3096,
+    "pages_succeeded": 2672,
+    "pages_scanned": 3205,
+    "pages_audited": 2693,
+    "blocked_pages": 17,
+    "robots_skipped": 3,
+    "engine_completed": {
+     "axe": 2693,
+     "alfa": 689,
+     "plain-language": 1332,
+     "deprecated-html": 252,
+     "resources": 2693,
+     "standards": 1361,
+     "security": 289,
+     "lighthouse": 246,
+     "sustainability": 310,
+     "tech": 256
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 5,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {
+     "alfa": {
+      "page-too-large": 5
+     }
+    },
+    "error_statuses": {
+     "400": 1,
+     "404": 409
+    },
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 3179,
+    "sample": [
+     "https://www.cdc.gov/nchs/products/databriefs/db316.htm",
+     "https://www.cdc.gov/PCD/issues/2009/jan/07_0168_zhs.htm",
+     "https://www.cdc.gov/niosh/docs/video/2014-115/default.html",
+     "https://www.cdc.gov/pcd/issues/2006/jul/05_0085_zht.htm",
+     "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5934a5.htm?s_cid=mm5934a5_w",
+     "https://www.cdc.gov/flu?s_cid=partners8",
+     "https://www.cdc.gov/PCD/issues/2006/oct/06_0026.htm",
+     "https://www.cdc.gov/vaccines/hcp/vis",
+     "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5907a4.htm",
+     "https://www.cdc.gov/pcd/issues/2005/apr/04_0142a.htm"
+    ]
+   },
+   "new_urls": 3201
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 4,
+    "previous_completed": 2650,
+    "current_completed": 2693,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 5,
+      "current": 5,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 4,
+      "current": 4,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   },
+   "alfa": {
+    "status": "not_comparable",
+    "reason": "no_matched_pages",
+    "matched_pages": 0,
+    "previous_completed": 665,
+    "current_completed": 689,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": null,
+    "rule_changes": null
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

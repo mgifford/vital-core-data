@@ -1,7 +1,7 @@
 {
  "domain": "www.cms.gov",
  "week": "2026-W46",
- "generatedAt": "2026-11-19T11:00:52.219Z",
+ "generatedAt": "2026-12-21T21:17:42.479Z",
  "pagesScanned": 3944,
  "pagesAudited": 2390,
  "coverage": {
@@ -147314,6 +147314,175 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W46",
+  "previous_week": "2026-W45",
+  "coverage": {
+   "previous": {
+    "access_level": "partial",
+    "pages_attempted": 5699,
+    "pages_succeeded": 3437,
+    "pages_scanned": 5918,
+    "pages_audited": 3430,
+    "blocked_pages": 2218,
+    "robots_skipped": 5,
+    "engine_completed": {
+     "axe": 3430,
+     "alfa": 491,
+     "plain-language": 1717,
+     "deprecated-html": 329,
+     "resources": 2574,
+     "standards": 1703,
+     "security": 347,
+     "lighthouse": 354,
+     "sustainability": 359,
+     "tech": 351
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 44
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "partial",
+    "pages_attempted": 3801,
+    "pages_succeeded": 2390,
+    "pages_scanned": 3944,
+    "pages_audited": 2390,
+    "blocked_pages": 1391,
+    "robots_skipped": 6,
+    "engine_completed": {
+     "axe": 2390,
+     "alfa": 364,
+     "plain-language": 1175,
+     "deprecated-html": 240,
+     "resources": 1788,
+     "standards": 1194,
+     "security": 233,
+     "lighthouse": 245,
+     "sustainability": 226,
+     "tech": 239
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 20
+    },
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 5645,
+    "sample": [
+     "https://www.cms.gov/newsroom/search?f%5B0%5D=newsroom_article_type%3A29586&f%5B1%5D=newsroom_article_type%3A29601&f%5B2%5D=topic%3A21&f%5B3%5D=topic%3A61&f%5B4%5D=topic%3A101&f%5B5%5D=topic%3A121&f%5B6%5D=topic%3A231&f%5B7%5D=topic%3A671&items_per_page=10&search_api_language=en&sort_by=field_date&sort_order=DESC",
+     "https://www.cms.gov/medicare-coverage-database/reports/local-coverage-proposed-lcds-alphabetical-report.aspx?lcdid=40402&proposedStatus=all&sortBy=title",
+     "https://www.cms.gov/icd10m/fy2025-version42.0-fullcode-cms/fullcode_cms/P1286.html",
+     "https://www.cms.gov/icd10m/version38-0-R1-fullcode-cms/fullcode_cms/P1107.html",
+     "https://www.cms.gov/icd10m/version38-0-R1-fullcode-cms/fullcode_cms/P0119.html",
+     "https://www.cms.gov/newsroom/search?f%5B0%5D=topic%3A21&f%5B1%5D=topic%3A61&f%5B2%5D=topic%3A186&f%5B3%5D=topic%3A436&f%5B4%5D=topic%3A671&items_per_page=10&search_api_language=en&sort_by=field_date&sort_order=DESC",
+     "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleId=60527&ver=3",
+     "https://www.cms.gov/medicare-coverage-database/search.aspx?error=Document+in+Archive&lcdid=37062&ver=25",
+     "https://www.cms.gov/medicare-coverage-database/search-results.aspx?areaId=all&contractOption=all&docType=F&keyword=psych&keywordType=all&lcdid=35397&sortBy=relevance",
+     "https://www.cms.gov/newsroom/search?f%5B0%5D=newsroom_article_type%3A29581&f%5B1%5D=topic%3A56&f%5B2%5D=topic%3A76&f%5B3%5D=topic%3A161&items_per_page=10&search_api_language=en&sort_by=field_date&sort_order=DESC"
+    ]
+   },
+   "new_urls": 3671
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 236,
+    "previous_completed": 3430,
+    "current_completed": 2390,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 0,
+      "current": 0,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 44,
+      "current": 44,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   },
+   "alfa": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 8,
+    "previous_completed": 491,
+    "current_completed": 364,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 52,
+      "current": 51,
+      "delta": -1
+     },
+     "pages_with_findings": {
+      "previous": 8,
+      "current": 8,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": [
+      {
+       "id": "sia-r57",
+       "pagesBefore": 6,
+       "pagesAfter": 4
+      }
+     ]
+    }
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

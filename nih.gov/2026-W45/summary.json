@@ -1,7 +1,7 @@
 {
  "domain": "nih.gov",
  "week": "2026-W45",
- "generatedAt": "2026-11-18T20:54:58.408Z",
+ "generatedAt": "2026-12-21T21:19:09.387Z",
  "pagesScanned": 2595,
  "pagesAudited": 17,
  "coverage": {
@@ -7332,6 +7332,137 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W45",
+  "previous_week": "2026-W44",
+  "coverage": {
+   "previous": {
+    "access_level": "partial",
+    "pages_attempted": 3664,
+    "pages_succeeded": 23,
+    "pages_scanned": 3655,
+    "pages_audited": 23,
+    "blocked_pages": 3631,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 23,
+     "alfa": 10,
+     "plain-language": 15,
+     "deprecated-html": 2,
+     "resources": 23,
+     "standards": 11,
+     "security": 2,
+     "lighthouse": 0,
+     "sustainability": 5,
+     "tech": 1
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 1
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "partial",
+    "pages_attempted": 2595,
+    "pages_succeeded": 17,
+    "pages_scanned": 2595,
+    "pages_audited": 17,
+    "blocked_pages": 2578,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 17,
+     "alfa": 4,
+     "plain-language": 9,
+     "deprecated-html": 3,
+     "resources": 17,
+     "standards": 6,
+     "security": 2,
+     "lighthouse": 3,
+     "sustainability": 1,
+     "tech": 3
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {},
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 1653,
+    "sample": [
+     "https://nih.gov/news-events/news-releases/hhs-doubles-ai-backed-childhood-cancer-research-funding",
+     "https://nih.gov/news-events/news-releases/adults-prediabetes-lifestyle-intervention-lowered-risk-developing-multiple-chronic-conditions",
+     "https://nih.gov/institutes-nih/nih-office-director/office-communications-public-liaison/freedom-information-act-office/other-public-information-servers",
+     "https://nih.gov/health-information/nih-clinical-research-trials-you/information-recruitment-retention-women-minorities-older-adults-clinical-research",
+     "https://nih.gov/news-events/nih-research-matters/potent-antibodies-found-people-recovered-covid-19",
+     "https://nih.gov/health-information/nih-clinical-research-trials-you/promotional-materials/learn-how-you-too-can-participate-tomorrows-medical-progress-poster",
+     "https://nih.gov/news-events/nih-research-matters/sleep-exercise-may-reduce-mutation-driven-inflammation",
+     "https://nih.gov/news-events/nih-research-matters/2021-research-highlights-human-health-advances-0",
+     "https://nih.gov/brain/research/systems-neuroscience",
+     "http://mailto:RADxInfo@nih.gov/news-events/news-releases/nih-funded-clinical-trial-links-frequent-anger-increased-risk-heart-disease"
+    ]
+   },
+   "new_urls": 593
+  },
+  "engines": {
+   "axe": {
+    "status": "not_comparable",
+    "reason": "no_matched_pages",
+    "matched_pages": 0,
+    "previous_completed": 23,
+    "current_completed": 17,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": null,
+    "rule_changes": null
+   },
+   "alfa": {
+    "status": "not_comparable",
+    "reason": "no_matched_pages",
+    "matched_pages": 0,
+    "previous_completed": 10,
+    "current_completed": 4,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": null,
+    "rule_changes": null
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

@@ -1,7 +1,7 @@
 {
  "domain": "nih.gov",
  "week": "2026-W47",
- "generatedAt": "2026-11-19T11:01:55.551Z",
+ "generatedAt": "2026-12-21T21:19:09.474Z",
  "pagesScanned": 1505,
  "pagesAudited": 7,
  "coverage": {
@@ -9334,6 +9334,137 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W47",
+  "previous_week": "2026-W46",
+  "coverage": {
+   "previous": {
+    "access_level": "partial",
+    "pages_attempted": 2595,
+    "pages_succeeded": 15,
+    "pages_scanned": 2595,
+    "pages_audited": 15,
+    "blocked_pages": 2580,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 15,
+     "alfa": 6,
+     "plain-language": 9,
+     "deprecated-html": 1,
+     "resources": 15,
+     "standards": 7,
+     "security": 2,
+     "lighthouse": 2,
+     "sustainability": 1,
+     "tech": 0
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {},
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "partial",
+    "pages_attempted": 1505,
+    "pages_succeeded": 7,
+    "pages_scanned": 1505,
+    "pages_audited": 7,
+    "blocked_pages": 1497,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 7,
+     "alfa": 6,
+     "plain-language": 4,
+     "deprecated-html": 0,
+     "resources": 7,
+     "standards": 4,
+     "security": 3,
+     "lighthouse": 1,
+     "sustainability": 1,
+     "tech": 1
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 1
+    },
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 1090,
+    "sample": [
+     "https://www.nih.gov/news-events/news-releases/modified-hiv-drug-reverses-vision-loss-paralysis-multiple-sclerosis-model",
+     "https://www.nih.gov/challenges/nih-complement-animal-research-experimentation-nams-reduction-practice-challenge",
+     "https://www.nih.gov/heal/award-policy/data-sharing-policy/common-data-elements-cdes-repository?page=14",
+     "https://www.nih.gov/about-nih/voices-nih-community/they-cant-be-talking-about-me",
+     "https://www.nih.gov/news-events/nih-research-matters/how-exercise-can-protect-against-alzheimers",
+     "https://www.nih.gov/news-events/nih-research-matters/skin-compounds-associated-attractiveness-mosquitoes",
+     "https://www.nih.gov/brain-initiative/research/tools-technologies-brain-cells-circuits/brain-initiative-cell-census-network",
+     "https://www.nih.gov/news-events/nih-research-matters/improving-parkinsons-disease-treatment",
+     "https://www.nih.gov/news-events/news-releases/brain-scan-guided-emergency-stroke-treatment-can-save-more-lives",
+     "https://www.nih.gov/news-events/nih-research-matters/gut-microbe-drives-autoimmunity"
+    ]
+   },
+   "new_urls": 0
+  },
+  "engines": {
+   "axe": {
+    "status": "not_comparable",
+    "reason": "no_matched_pages",
+    "matched_pages": 0,
+    "previous_completed": 15,
+    "current_completed": 7,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": null,
+    "rule_changes": null
+   },
+   "alfa": {
+    "status": "not_comparable",
+    "reason": "no_matched_pages",
+    "matched_pages": 0,
+    "previous_completed": 6,
+    "current_completed": 6,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": null,
+    "rule_changes": null
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

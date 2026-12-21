@@ -1,7 +1,7 @@
 {
  "domain": "data.cms.gov",
  "week": "2026-W45",
- "generatedAt": "2026-11-19T11:01:42.809Z",
+ "generatedAt": "2026-12-21T21:18:50.787Z",
  "pagesScanned": 3285,
  "pagesAudited": 2639,
  "coverage": {
@@ -98001,6 +98001,190 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W45",
+  "previous_week": "2026-W44",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 2843,
+    "pages_succeeded": 2637,
+    "pages_scanned": 3282,
+    "pages_audited": 2637,
+    "blocked_pages": 1,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 2637,
+     "alfa": 1312,
+     "plain-language": 1346,
+     "deprecated-html": 255,
+     "resources": 2637,
+     "standards": 1307,
+     "security": 246,
+     "lighthouse": 252,
+     "sustainability": 308,
+     "tech": 266
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 205
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 2855,
+    "pages_succeeded": 2640,
+    "pages_scanned": 3285,
+    "pages_audited": 2639,
+    "blocked_pages": 0,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 2639,
+     "alfa": 1312,
+     "plain-language": 1341,
+     "deprecated-html": 273,
+     "resources": 2639,
+     "standards": 1304,
+     "security": 281,
+     "lighthouse": 266,
+     "sustainability": 277,
+     "tech": 270
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 215
+    },
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 17,
+    "sample": [
+     "https://data.cms.gov/provider-data/search?theme=Home+health+services",
+     "https://data.cms.gov/provider-data/search",
+     "https://data.cms.gov/resources/pos-file-iqies-for-hha-asc-and-hospice-providers-methodology",
+     "https://data.cms.gov/cms-innovation-center-programs/end-stage-renal-disease-treatment-choices-model",
+     "https://data.cms.gov/cms-innovation-center-programs/alternative-payments-medicare-diabetes-prevention-program",
+     "https://data.cms.gov/provider-data/search?theme=Hospice+care",
+     "https://data.cms.gov/cms-innovation-center-programs/alternative-payments-comprehensive-primary-care-initiative-participating-primary-care-practices",
+     "https://data.cms.gov/Medicare-Enrollment/CROSSWALK-MEDICARE-PROVIDER-SUPPLIER-to-HEALTHCARE/j75i-rw8y",
+     "https://data.cms.gov/beta/provider-characteristics/medicare-provider-supplier-enrollment/medicare-provider-and-supplier-taxonomy-crosswalk",
+     "https://data.cms.gov/provider-data/search?theme=Inpatient+rehabilitation+facilities"
+    ]
+   },
+   "new_urls": 20
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 2621,
+    "previous_completed": 2637,
+    "current_completed": 2639,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 2,
+      "current": 2,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 1600,
+      "current": 1606,
+      "delta": 6
+     }
+    },
+    "rule_changes": {
+     "appeared": [
+      "empty-heading"
+     ],
+     "resolved": [],
+     "changed": [
+      {
+       "id": "heading-order",
+       "pagesBefore": 388,
+       "pagesAfter": 268
+      },
+      {
+       "id": "scrollable-region-focusable",
+       "pagesBefore": 736,
+       "pagesAfter": 804
+      }
+     ]
+    }
+   },
+   "alfa": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 674,
+    "previous_completed": 1312,
+    "current_completed": 1312,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 57,
+      "current": 59,
+      "delta": 2
+     },
+     "pages_with_findings": {
+      "previous": 674,
+      "current": 674,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [
+      "sia-r64"
+     ],
+     "resolved": [],
+     "changed": [
+      {
+       "id": "sia-r53",
+       "pagesBefore": 81,
+       "pagesAfter": 54
+      }
+     ]
+    }
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

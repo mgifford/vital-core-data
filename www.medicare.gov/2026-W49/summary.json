@@ -1,7 +1,7 @@
 {
  "domain": "www.medicare.gov",
  "week": "2026-W49",
- "generatedAt": "2026-12-02T11:18:16.110Z",
+ "generatedAt": "2026-12-21T21:17:52.273Z",
  "pagesScanned": 1249,
  "pagesAudited": 1192,
  "coverage": {
@@ -44827,6 +44827,167 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W49",
+  "previous_week": "2026-W48",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 1179,
+    "pages_succeeded": 1164,
+    "pages_scanned": 1242,
+    "pages_audited": 1184,
+    "blocked_pages": 0,
+    "robots_skipped": 98,
+    "engine_completed": {
+     "axe": 1184,
+     "alfa": 304,
+     "plain-language": 594,
+     "deprecated-html": 124,
+     "resources": 1184,
+     "standards": 601,
+     "security": 111,
+     "lighthouse": 119,
+     "sustainability": 131,
+     "tech": 111
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 16
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 1207,
+    "pages_succeeded": 1192,
+    "pages_scanned": 1249,
+    "pages_audited": 1192,
+    "blocked_pages": 0,
+    "robots_skipped": 102,
+    "engine_completed": {
+     "axe": 1192,
+     "alfa": 314,
+     "plain-language": 590,
+     "deprecated-html": 111,
+     "resources": 1192,
+     "standards": 616,
+     "security": 123,
+     "lighthouse": 122,
+     "sustainability": 134,
+     "tech": 110
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 15
+    },
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 8,
+    "sample": [
+     "https://www.medicare.gov/my/account-settings?client_id=max&client_id=max&client_id=max&client_id=max&client_id=max&client_id=max&client_id=max&client_id=max&Lang=en-us&Lang=en-us&Lang=en-us&Lang=en-us&Lang=en-us&Lang=en-us&Lang=en-us&Lang=es-mx&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy&redirect_uri=https%3A%2F%2Fwww.medicare.gov%2Fmy",
+     "https://www.medicare.gov/coverage/respiratory-syncytial-virus-rsv-shot",
+     "https://www.medicare.gov/coverage/continuous-positive-airway-pressure-devices",
+     "https://www.medicare.gov/care-compare/resources/care-compare/resources/information-about-provider-types",
+     "https://www.medicare.gov/coverage/computed-tomography-ct-colonography-screening",
+     "https://www.medicare.gov/coverage/oxygen-equipment-accessories",
+     "https://www.medicare.gov/coverage/infusion-pumps-supplies",
+     "https://www.medicare.gov/care-compare?guidedSearch=CommunityHealthCenter"
+    ]
+   },
+   "new_urls": 15
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 1176,
+    "previous_completed": 1184,
+    "current_completed": 1192,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 2,
+      "current": 2,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 597,
+      "current": 597,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   },
+   "alfa": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 68,
+    "previous_completed": 304,
+    "current_completed": 314,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 15,
+      "current": 15,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 68,
+      "current": 68,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

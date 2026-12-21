@@ -1,12 +1,12 @@
 {
  "domain": "data.medicaid.gov",
  "week": "2026-W47",
- "generatedAt": "2026-11-20T20:44:59.056Z",
+ "generatedAt": "2026-12-21T21:18:57.959Z",
  "pagesScanned": 3428,
  "pagesAudited": 2724,
  "coverage": {
   "axe": 2724,
-  "alfa": 1350,
+  "alfa": 1335,
   "plain-language": 1401,
   "resources": 2724,
   "standards": 1337,
@@ -54138,6 +54138,170 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W47",
+  "previous_week": "2026-W46",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 2718,
+    "pages_succeeded": 2715,
+    "pages_scanned": 3417,
+    "pages_audited": 2714,
+    "blocked_pages": 0,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 2714,
+     "alfa": 1387,
+     "plain-language": 1355,
+     "deprecated-html": 263,
+     "resources": 2714,
+     "standards": 1361,
+     "security": 303,
+     "lighthouse": 282,
+     "sustainability": 278,
+     "tech": 276
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 4,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {
+     "alfa": {
+      "page-too-large": 4
+     }
+    },
+    "error_statuses": {
+     "404": 3
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 2727,
+    "pages_succeeded": 2724,
+    "pages_scanned": 3428,
+    "pages_audited": 2724,
+    "blocked_pages": 0,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 2724,
+     "alfa": 1335,
+     "plain-language": 1401,
+     "deprecated-html": 245,
+     "resources": 2724,
+     "standards": 1337,
+     "security": 302,
+     "lighthouse": 271,
+     "sustainability": 288,
+     "tech": 277
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 15,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {
+     "alfa": {
+      "page-too-large": 15
+     }
+    },
+    "error_statuses": {
+     "404": 3
+    },
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 3,
+    "sample": [
+     "https://data.medicaid.gov/medicaid-chip-eligibility-enrollment-snapshot-data?page=39",
+     "https://data.medicaid.gov/medicaid-chip-eligibility-enrollment-snapshot-data?page=38",
+     "https://data.medicaid.gov/eligibility-enrollment-snapshot-data?page=4"
+    ]
+   },
+   "new_urls": 14
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 2711,
+    "previous_completed": 2714,
+    "current_completed": 2724,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 0,
+      "current": 0,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 90,
+      "current": 90,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   },
+   "alfa": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 659,
+    "previous_completed": 1387,
+    "current_completed": 1335,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 37,
+      "current": 37,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 659,
+      "current": 659,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

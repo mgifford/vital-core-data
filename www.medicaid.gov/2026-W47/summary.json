@@ -1,7 +1,7 @@
 {
  "domain": "www.medicaid.gov",
  "week": "2026-W47",
- "generatedAt": "2026-11-22T19:58:58.221Z",
+ "generatedAt": "2026-12-21T21:18:10.336Z",
  "pagesScanned": 7491,
  "pagesAudited": 7459,
  "coverage": {
@@ -237060,6 +237060,169 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W47",
+  "previous_week": "2026-W46",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 6575,
+    "pages_succeeded": 6281,
+    "pages_scanned": 6590,
+    "pages_audited": 6281,
+    "blocked_pages": 292,
+    "robots_skipped": 10,
+    "engine_completed": {
+     "axe": 6281,
+     "alfa": 3110,
+     "plain-language": 3125,
+     "deprecated-html": 605,
+     "resources": 6281,
+     "standards": 3190,
+     "security": 637,
+     "lighthouse": 655,
+     "sustainability": 623,
+     "tech": 607
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 2
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 7462,
+    "pages_succeeded": 7459,
+    "pages_scanned": 7491,
+    "pages_audited": 7459,
+    "blocked_pages": 1,
+    "robots_skipped": 9,
+    "engine_completed": {
+     "axe": 7459,
+     "alfa": 3732,
+     "plain-language": 3691,
+     "deprecated-html": 767,
+     "resources": 7459,
+     "standards": 3784,
+     "security": 747,
+     "lighthouse": 726,
+     "sustainability": 775,
+     "tech": 722
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 2
+    },
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 6124,
+    "sample": [
+     "https://www.medicaid.gov/faq?f%5B0%5D=sub_topic_faq_library_facet%3A1986&f%5B1%5D=topic_faq_library_facet%3A2206&f%5B2%5D=topic_faq_library_facet%3A2226&page=84",
+     "https://www.medicaid.gov/medicaid/medicaid-state-plan-amendments?f%5B0%5D=state%3A746&f%5B1%5D=state%3A8296&page=1659&task=event-based-vision",
+     "https://www.medicaid.gov/tmsis/dataguide/v4/data-elements/cot003157",
+     "https://www.medicaid.gov/federal-policy-guidance?f%5B0%5D=fpg_topics_facet%3A1011&f%5B1%5D=fpg_topics_facet%3A1501&f%5B2%5D=fpg_topics_facet%3A1526&f%5B3%5D=fpg_topics_facet%3A6486&f%5B4%5D=fpg_topics_facet%3A8411&f%5B5%5D=fpg_topics_facet%3A8606&f%5B6%5D=fpg_topics_facet%3A8701&f%5B7%5D=fpg_topics_facet%3A8891&f%5B8%5D=fpg_topics_facet%3A8901&page=5",
+     "https://www.medicaid.gov/medicaid/medicaid-state-plan-amendments?f%5B0%5D=topics%3A936&f%5B1%5D=topics%3A3046&page=1671",
+     "https://www.medicaid.gov/medicaid/medicaid-state-plan-amendments?f%5B0%5D=state%3A711&f%5B1%5D=state%3A791&f%5B2%5D=state%3A861&f%5B3%5D=state%3A916&f%5B4%5D=state%3A991&f%5B5%5D=state%3A996&page=1674",
+     "https://www.medicaid.gov/faq?f%5B0%5D=sub_topic_faq_library_facet%3A1926&f%5B1%5D=sub_topic_faq_library_facet%3A2371&f%5B2%5D=sub_topic_faq_library_facet%3A2491&page=81",
+     "https://www.medicaid.gov/tmsis/dataguide/v4/validation-rules/rule-2806",
+     "https://www.medicaid.gov/medicaid/section-1115-demo/demonstration-and-waiver-list?f%5B0%5D=waiver_state_facet%3A736&f%5B1%5D=waiver_state_facet%3A766&page=6",
+     "https://www.medicaid.gov/medicaid/medicaid-state-plan-amendments?f%5B0%5D=state%3A851&f%5B1%5D=state%3A961&f%5B2%5D=topics%3A7296&page=1680"
+    ]
+   },
+   "new_urls": 7025
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 442,
+    "previous_completed": 6281,
+    "current_completed": 7459,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 1,
+      "current": 1,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 442,
+      "current": 442,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   },
+   "alfa": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 106,
+    "previous_completed": 3110,
+    "current_completed": 3732,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 75,
+      "current": 82,
+      "delta": 7
+     },
+     "pages_with_findings": {
+      "previous": 106,
+      "current": 106,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

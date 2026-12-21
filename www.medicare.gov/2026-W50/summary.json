@@ -1,7 +1,7 @@
 {
  "domain": "www.medicare.gov",
  "week": "2026-W50",
- "generatedAt": "2026-12-10T03:35:50.785Z",
+ "generatedAt": "2026-12-21T21:17:52.538Z",
  "pagesScanned": 1256,
  "pagesAudited": 1198,
  "coverage": {
@@ -51959,6 +51959,161 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W50",
+  "previous_week": "2026-W49",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 1207,
+    "pages_succeeded": 1192,
+    "pages_scanned": 1249,
+    "pages_audited": 1192,
+    "blocked_pages": 0,
+    "robots_skipped": 102,
+    "engine_completed": {
+     "axe": 1192,
+     "alfa": 314,
+     "plain-language": 590,
+     "deprecated-html": 111,
+     "resources": 1192,
+     "standards": 616,
+     "security": 123,
+     "lighthouse": 122,
+     "sustainability": 134,
+     "tech": 110
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 15
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 1214,
+    "pages_succeeded": 1198,
+    "pages_scanned": 1256,
+    "pages_audited": 1198,
+    "blocked_pages": 0,
+    "robots_skipped": 102,
+    "engine_completed": {
+     "axe": 1198,
+     "alfa": 280,
+     "plain-language": 612,
+     "deprecated-html": 115,
+     "resources": 1198,
+     "standards": 600,
+     "security": 110,
+     "lighthouse": 115,
+     "sustainability": 131,
+     "tech": 111
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 16
+    },
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 2,
+    "sample": [
+     "https://www.medicare.gov/care-compare/resources/care-compare/resources/information-for-providers",
+     "https://www.medicare.gov/coverage/blood-based-biomarker-tests-for-colorectal-cancer-screening"
+    ]
+   },
+   "new_urls": 9
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 1189,
+    "previous_completed": 1192,
+    "current_completed": 1198,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 2,
+      "current": 2,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 604,
+      "current": 604,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   },
+   "alfa": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 67,
+    "previous_completed": 314,
+    "current_completed": 280,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 15,
+      "current": 15,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 67,
+      "current": 67,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",

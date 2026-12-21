@@ -1,7 +1,7 @@
 {
  "domain": "www.healthcare.gov",
  "week": "2026-W46",
- "generatedAt": "2026-11-19T11:01:52.221Z",
+ "generatedAt": "2026-12-21T21:19:04.097Z",
  "pagesScanned": 554,
  "pagesAudited": 554,
  "coverage": {
@@ -32735,6 +32735,154 @@
    "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
    "No energy measurement or causal attribution is included."
   ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W46",
+  "previous_week": "2026-W45",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 554,
+    "pages_succeeded": 554,
+    "pages_scanned": 554,
+    "pages_audited": 554,
+    "blocked_pages": 0,
+    "robots_skipped": 8,
+    "engine_completed": {
+     "axe": 554,
+     "alfa": 285,
+     "plain-language": 301,
+     "deprecated-html": 63,
+     "resources": 554,
+     "standards": 297,
+     "security": 59,
+     "lighthouse": 48,
+     "sustainability": 52,
+     "tech": 53
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {},
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "ok",
+    "pages_attempted": 554,
+    "pages_succeeded": 554,
+    "pages_scanned": 554,
+    "pages_audited": 554,
+    "blocked_pages": 0,
+    "robots_skipped": 8,
+    "engine_completed": {
+     "axe": 554,
+     "alfa": 262,
+     "plain-language": 284,
+     "deprecated-html": 45,
+     "resources": 554,
+     "standards": 288,
+     "security": 57,
+     "lighthouse": 45,
+     "sustainability": 45,
+     "tech": 62
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {},
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 0,
+    "sample": []
+   },
+   "new_urls": 0
+  },
+  "engines": {
+   "axe": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 554,
+    "previous_completed": 554,
+    "current_completed": 554,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [
+     "4.14.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 1,
+      "current": 1,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 536,
+      "current": 537,
+      "delta": 1
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   },
+   "alfa": {
+    "status": "comparable",
+    "reason": null,
+    "matched_pages": 132,
+    "previous_completed": 285,
+    "current_completed": 262,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [
+     "0.117.0"
+    ],
+    "version_status": "same",
+    "metrics": {
+     "median_findings": {
+      "previous": 50,
+      "current": 50,
+      "delta": 0
+     },
+     "pages_with_findings": {
+      "previous": 132,
+      "current": 132,
+      "delta": 0
+     }
+    },
+    "rule_changes": {
+     "appeared": [],
+     "resolved": [],
+     "changed": []
+    }
+   }
+  }
  },
  "evidenceCoverage": {
   "basis": "findings",
