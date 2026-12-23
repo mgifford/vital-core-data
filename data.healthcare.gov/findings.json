@@ -1,6 +1,6 @@
 {
  "domain": "data.healthcare.gov",
- "updatedAt": "2026-12-22T19:39:14.727Z",
+ "updatedAt": "2026-12-23T19:18:30.067Z",
  "findings": {
   "VS-179ad9b3": {
    "engine": "Siteimprove Alfa",
@@ -41,7 +41,7 @@
    "wcag": "2.5.3",
    "severity": "Moderate",
    "firstSeen": "2026-W24",
-   "lastSeen": "2026-W51",
+   "lastSeen": "2026-W52",
    "_weeks": [
     "2026-W24",
     "2026-W25",
@@ -68,14 +68,17 @@
     "2026-W48",
     "2026-W49",
     "2026-W50",
-    "2026-W51"
+    "2026-W51",
+    "2026-W52"
    ],
-   "weeksSeen": 26,
-   "lastPagesAffected": 1,
+   "weeksSeen": 27,
+   "lastPagesAffected": 4,
    "lastAffectedPages": [
-    "https://data.healthcare.gov/?page=5"
-   ],
-   "_coverageLost": true
+    "https://data.healthcare.gov/?page=5",
+    "https://data.healthcare.gov/?page=4",
+    "https://data.healthcare.gov/home",
+    "https://data.healthcare.gov/?page=2"
+   ]
   },
   "VS-a0bdbdf6": {
    "engine": "axe-core",
@@ -117,10 +120,16 @@
     "2026-W52"
    ],
    "weeksSeen": 29,
-   "lastPagesAffected": 9,
+   "lastPagesAffected": 15,
    "lastAffectedPages": [
+    "https://data.healthcare.gov/datasets?keyword%5B%5D=federal+poverty+level",
+    "https://data.healthcare.gov/datasets?keyword%5B%5D=consumer+type",
     "https://data.healthcare.gov/datasets?keyword%5B%5D=qualifying+health+plan",
+    "https://data.healthcare.gov/datasets?keyword%5B%5D=metal+level",
+    "https://data.healthcare.gov/datasets?keyword%5B%5D=county",
+    "https://data.healthcare.gov/datasets?keyword%5B%5D=2025",
     "https://data.healthcare.gov/datasets?keyword%5B%5D=aptc",
+    "https://data.healthcare.gov/datasets?keyword%5B%5D=household+income",
     "https://data.healthcare.gov/datasets?keyword%5B%5D=race",
     "https://data.healthcare.gov/datasets?keyword%5B%5D=age",
     "https://data.healthcare.gov/datasets?keyword%5B%5D=advanced+premium+tax+credit",
@@ -166,9 +175,12 @@
     "2026-W52"
    ],
    "weeksSeen": 25,
-   "lastPagesAffected": 11,
+   "lastPagesAffected": 14,
    "lastAffectedPages": [
+    "https://data.healthcare.gov/datasets?keyword%5B%5D=federal+poverty+level",
+    "https://data.healthcare.gov/datasets?keyword%5B%5D=county",
     "https://data.healthcare.gov/datasets?page=34",
+    "https://data.healthcare.gov/datasets?keyword%5B%5D=household+income",
     "https://data.healthcare.gov/de-intake-form",
     "https://data.healthcare.gov/datasets?page=35",
     "https://data.healthcare.gov/datasets?keyword%5B%5D=age",
@@ -266,33 +278,33 @@
     "2026-W52"
    ],
    "weeksSeen": 29,
-   "lastPagesAffected": 441,
+   "lastPagesAffected": 684,
    "lastAffectedPages": [
+    "https://data.healthcare.gov/dataset/brrf-yhzh?page=2",
     "https://data.healthcare.gov/dataset/wrir-p5fi?page=3",
     "https://data.healthcare.gov/dataset/cuxs-34br?page=2",
+    "https://data.healthcare.gov/dataset/tfna-vz76?page=2",
     "https://data.healthcare.gov/dataset/kcsx-yk8u?page=3",
     "https://data.healthcare.gov/dataset/570909ba-339e-4f96-8c31-7883511e8237?page=2",
+    "https://data.healthcare.gov/dataset/846c68d5-9b76-453e-a29f-659378fed9b5?page=52812",
+    "https://data.healthcare.gov/dataset/846c68d5-9b76-453e-a29f-659378fed9b5?page=52850",
     "https://data.healthcare.gov/dataset/ymjk-c2ng?page=5",
+    "https://data.healthcare.gov/dataset/mibd-6jin",
     "https://data.healthcare.gov/dataset/0fbac6c0-9db7-4207-bdf3-ab4a1d7fdd84?page=3",
     "https://data.healthcare.gov/dataset/n2pf-y4nw",
     "https://data.healthcare.gov/dataset/wb6u-x2ny?page=42956",
+    "https://data.healthcare.gov/dataset/kxde-2cd8?page=156",
     "https://data.healthcare.gov/dataset/cpmk-xcsy",
+    "https://data.healthcare.gov/dataset/0fbac6c0-9db7-4207-bdf3-ab4a1d7fdd84?page=5",
+    "https://data.healthcare.gov/dataset/5p3f-bhu4?page=2",
     "https://data.healthcare.gov/dataset/2s43-xj6q?page=403",
     "https://data.healthcare.gov/dataset/gmjp-zpzt?page=2",
     "https://data.healthcare.gov/dataset/e8uy-7rnp?page=332",
+    "https://data.healthcare.gov/dataset/5p3f-bhu4?page=3",
+    "https://data.healthcare.gov/dataset/ab6b8ea6-fdd8-4eb6-9fe6-7a93aca92b46?page=299",
+    "https://data.healthcare.gov/dataset/8a1786d6-e3cc-43be-bcfa-10e98f514ba4?page=2",
     "https://data.healthcare.gov/dataset/i982-vm9r?page=3",
-    "https://data.healthcare.gov/dataset/a2km-i629",
-    "https://data.healthcare.gov/dataset/3edfe68f-b783-4e98-9120-20014dd0fe49",
-    "https://data.healthcare.gov/dataset/aue3-def6?page=4",
-    "https://data.healthcare.gov/dataset/pmxe-irvb?page=4",
-    "https://data.healthcare.gov/dataset/1cec574b-9353-41cf-9c81-b7c49c482bb2?page=2",
-    "https://data.healthcare.gov/dataset/66b55b41-152e-44c2-9727-158401c2e526",
-    "https://data.healthcare.gov/dataset/r3nu-ebdw?page=5",
-    "https://data.healthcare.gov/dataset/yaaf-rjhy?page=3",
-    "https://data.healthcare.gov/dataset/0a973ff8-9926-49c5-91e1-ee6c9c1288e1?page=506",
-    "https://data.healthcare.gov/dataset/e4rr-zk4i?page=3",
-    "https://data.healthcare.gov/dataset/8060e816-b052-42b3-ad60-9eac699d7c8b?page=5",
-    "https://data.healthcare.gov/dataset/e4rr-zk4i?page=4436"
+    "https://data.healthcare.gov/dataset/gmjp-zpzt?page=4"
    ]
   },
   "VS-a48e6078": {
@@ -446,33 +458,33 @@
     "2026-W52"
    ],
    "weeksSeen": 29,
-   "lastPagesAffected": 551,
+   "lastPagesAffected": 846,
    "lastAffectedPages": [
+    "https://data.healthcare.gov/dataset/brrf-yhzh?page=2",
     "https://data.healthcare.gov/dataset/wrir-p5fi?page=3",
     "https://data.healthcare.gov/dataset/cuxs-34br?page=2",
+    "https://data.healthcare.gov/dataset/tfna-vz76?page=2",
     "https://data.healthcare.gov/dataset/kcsx-yk8u?page=3",
     "https://data.healthcare.gov/dataset/570909ba-339e-4f96-8c31-7883511e8237?page=2",
     "https://data.healthcare.gov/datasets?keyword%5B0%5D=healthcare",
+    "https://data.healthcare.gov/dataset/846c68d5-9b76-453e-a29f-659378fed9b5?page=52812",
+    "https://data.healthcare.gov/dataset/846c68d5-9b76-453e-a29f-659378fed9b5?page=52850",
     "https://data.healthcare.gov/dataset/ymjk-c2ng?page=5",
+    "https://data.healthcare.gov/datasets?keyword%5B0%5D=QHP+Landscape",
+    "https://data.healthcare.gov/dataset/mibd-6jin",
     "https://data.healthcare.gov/dataset/0fbac6c0-9db7-4207-bdf3-ab4a1d7fdd84?page=3",
     "https://data.healthcare.gov/dataset/n2pf-y4nw",
     "https://data.healthcare.gov/dataset/wb6u-x2ny?page=42956",
+    "https://data.healthcare.gov/datasets?keyword%5B%5D=federal+poverty+level",
+    "https://data.healthcare.gov/dataset/kxde-2cd8?page=156",
     "https://data.healthcare.gov/dataset/cpmk-xcsy",
+    "https://data.healthcare.gov/dataset/0fbac6c0-9db7-4207-bdf3-ab4a1d7fdd84?page=5",
+    "https://data.healthcare.gov/dataset/5p3f-bhu4?page=2",
     "https://data.healthcare.gov/dataset/2s43-xj6q?page=403",
+    "https://data.healthcare.gov/ab-registration-completion-list?page=39556",
     "https://data.healthcare.gov/dataset/gmjp-zpzt?page=2",
     "https://data.healthcare.gov/dataset/ncbw-vdsn?page=4",
-    "https://data.healthcare.gov/dataset/e8uy-7rnp?page=332",
-    "https://data.healthcare.gov/dataset/i982-vm9r?page=3",
-    "https://data.healthcare.gov/dataset/a2km-i629",
-    "https://data.healthcare.gov/dataset/3edfe68f-b783-4e98-9120-20014dd0fe49",
-    "https://data.healthcare.gov/dataset/aue3-def6?page=4",
-    "https://data.healthcare.gov/dataset/pmxe-irvb?page=4",
-    "https://data.healthcare.gov/dataset/1cec574b-9353-41cf-9c81-b7c49c482bb2?page=2",
-    "https://data.healthcare.gov/dataset/66b55b41-152e-44c2-9727-158401c2e526",
-    "https://data.healthcare.gov/dataset/r3nu-ebdw?page=5",
-    "https://data.healthcare.gov/dataset/yaaf-rjhy?page=3",
-    "https://data.healthcare.gov/dataset/0a973ff8-9926-49c5-91e1-ee6c9c1288e1?page=506",
-    "https://data.healthcare.gov/dataset/e4rr-zk4i?page=3"
+    "https://data.healthcare.gov/dataset/e8uy-7rnp?page=332"
    ]
   },
   "VS-cb53cc4d": {
@@ -515,33 +527,33 @@
     "2026-W52"
    ],
    "weeksSeen": 29,
-   "lastPagesAffected": 551,
+   "lastPagesAffected": 846,
    "lastAffectedPages": [
+    "https://data.healthcare.gov/dataset/brrf-yhzh?page=2",
     "https://data.healthcare.gov/dataset/wrir-p5fi?page=3",
     "https://data.healthcare.gov/dataset/cuxs-34br?page=2",
+    "https://data.healthcare.gov/dataset/tfna-vz76?page=2",
     "https://data.healthcare.gov/dataset/kcsx-yk8u?page=3",
     "https://data.healthcare.gov/dataset/570909ba-339e-4f96-8c31-7883511e8237?page=2",
     "https://data.healthcare.gov/datasets?keyword%5B0%5D=healthcare",
+    "https://data.healthcare.gov/dataset/846c68d5-9b76-453e-a29f-659378fed9b5?page=52812",
+    "https://data.healthcare.gov/dataset/846c68d5-9b76-453e-a29f-659378fed9b5?page=52850",
     "https://data.healthcare.gov/dataset/ymjk-c2ng?page=5",
+    "https://data.healthcare.gov/datasets?keyword%5B0%5D=QHP+Landscape",
+    "https://data.healthcare.gov/dataset/mibd-6jin",
     "https://data.healthcare.gov/dataset/0fbac6c0-9db7-4207-bdf3-ab4a1d7fdd84?page=3",
     "https://data.healthcare.gov/dataset/n2pf-y4nw",
     "https://data.healthcare.gov/dataset/wb6u-x2ny?page=42956",
+    "https://data.healthcare.gov/datasets?keyword%5B%5D=federal+poverty+level",
+    "https://data.healthcare.gov/dataset/kxde-2cd8?page=156",
     "https://data.healthcare.gov/dataset/cpmk-xcsy",
+    "https://data.healthcare.gov/dataset/0fbac6c0-9db7-4207-bdf3-ab4a1d7fdd84?page=5",
+    "https://data.healthcare.gov/dataset/5p3f-bhu4?page=2",
     "https://data.healthcare.gov/dataset/2s43-xj6q?page=403",
+    "https://data.healthcare.gov/ab-registration-completion-list?page=39556",
     "https://data.healthcare.gov/dataset/gmjp-zpzt?page=2",
     "https://data.healthcare.gov/dataset/ncbw-vdsn?page=4",
-    "https://data.healthcare.gov/dataset/e8uy-7rnp?page=332",
-    "https://data.healthcare.gov/dataset/i982-vm9r?page=3",
-    "https://data.healthcare.gov/dataset/a2km-i629",
-    "https://data.healthcare.gov/dataset/3edfe68f-b783-4e98-9120-20014dd0fe49",
-    "https://data.healthcare.gov/dataset/aue3-def6?page=4",
-    "https://data.healthcare.gov/dataset/pmxe-irvb?page=4",
-    "https://data.healthcare.gov/dataset/1cec574b-9353-41cf-9c81-b7c49c482bb2?page=2",
-    "https://data.healthcare.gov/dataset/66b55b41-152e-44c2-9727-158401c2e526",
-    "https://data.healthcare.gov/dataset/r3nu-ebdw?page=5",
-    "https://data.healthcare.gov/dataset/yaaf-rjhy?page=3",
-    "https://data.healthcare.gov/dataset/0a973ff8-9926-49c5-91e1-ee6c9c1288e1?page=506",
-    "https://data.healthcare.gov/dataset/e4rr-zk4i?page=3"
+    "https://data.healthcare.gov/dataset/e8uy-7rnp?page=332"
    ]
   },
   "VS-7118fead": {
@@ -584,9 +596,11 @@
     "2026-W52"
    ],
    "weeksSeen": 29,
-   "lastPagesAffected": 2,
+   "lastPagesAffected": 4,
    "lastAffectedPages": [
+    "https://data.healthcare.gov/cciio/ecp_form?faq=how+do+i+download+csv+files+in+excel%3F",
     "https://data.healthcare.gov/about/faq",
+    "https://data.healthcare.gov/about/software-specs-and-limits",
     "https://data.healthcare.gov/about/contact-us"
    ]
   },
@@ -630,9 +644,10 @@
     "2026-W52"
    ],
    "weeksSeen": 29,
-   "lastPagesAffected": 4,
+   "lastPagesAffected": 5,
    "lastAffectedPages": [
     "https://data.healthcare.gov/about/faq",
+    "https://data.healthcare.gov/about/software-specs-and-limits",
     "https://data.healthcare.gov/about/api",
     "https://data.healthcare.gov/about/program-overview",
     "https://data.healthcare.gov/about/contact-us"
@@ -678,9 +693,14 @@
     "2026-W52"
    ],
    "weeksSeen": 29,
-   "lastPagesAffected": 1,
+   "lastPagesAffected": 6,
    "lastAffectedPages": [
-    "https://data.healthcare.gov/"
+    "https://data.healthcare.gov/?page=5",
+    "https://data.healthcare.gov/?page=3",
+    "https://data.healthcare.gov/?page=4",
+    "https://data.healthcare.gov/",
+    "https://data.healthcare.gov/home",
+    "https://data.healthcare.gov/?page=2"
    ]
   },
   "VS-f054f4a4": {
@@ -690,7 +710,7 @@
    "wcag": null,
    "severity": "Moderate",
    "firstSeen": "2026-W24",
-   "lastSeen": "2026-W51",
+   "lastSeen": "2026-W52",
    "_weeks": [
     "2026-W24",
     "2026-W25",
@@ -717,14 +737,17 @@
     "2026-W48",
     "2026-W49",
     "2026-W50",
-    "2026-W51"
+    "2026-W51",
+    "2026-W52"
    ],
-   "weeksSeen": 26,
-   "lastPagesAffected": 1,
+   "weeksSeen": 27,
+   "lastPagesAffected": 4,
    "lastAffectedPages": [
-    "https://data.healthcare.gov/?page=5"
-   ],
-   "_coverageLost": true
+    "https://data.healthcare.gov/?page=5",
+    "https://data.healthcare.gov/?page=4",
+    "https://data.healthcare.gov/home",
+    "https://data.healthcare.gov/?page=2"
+   ]
   },
   "VS-e05344b9": {
    "engine": "Siteimprove Alfa",
@@ -733,7 +756,7 @@
    "wcag": null,
    "severity": "Moderate",
    "firstSeen": "2026-W24",
-   "lastSeen": "2026-W50",
+   "lastSeen": "2026-W52",
    "_weeks": [
     "2026-W24",
     "2026-W26",
@@ -759,13 +782,13 @@
     "2026-W47",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W52"
    ],
-   "weeksSeen": 25,
-   "lastPagesAffected": 2,
+   "weeksSeen": 26,
+   "lastPagesAffected": 1,
    "lastAffectedPages": [
-    "https://data.healthcare.gov/cciio/ecp_form?faq=how+do+i+download+csv+files+in+excel%3F",
-    "https://data.healthcare.gov/de-intake-form"
+    "https://data.healthcare.gov/cciio/ecp_form?faq=how+do+i+download+csv+files+in+excel%3F"
    ]
   },
   "VS-fa44f293": {
@@ -906,8 +929,11 @@
     "2026-W52"
    ],
    "weeksSeen": 22,
-   "lastPagesAffected": 5,
+   "lastPagesAffected": 8,
    "lastAffectedPages": [
+    "https://data.healthcare.gov/datasets?keyword%5B%5D=federal+poverty+level",
+    "https://data.healthcare.gov/datasets?keyword%5B%5D=county",
+    "https://data.healthcare.gov/datasets?keyword%5B%5D=household+income",
     "https://data.healthcare.gov/datasets?keyword%5B%5D=age",
     "https://data.healthcare.gov/datasets?keyword%5B%5D=advanced+premium+tax+credit",
     "https://data.healthcare.gov/datasets?keyword%5B%5D=ECP",
@@ -1042,8 +1068,9 @@
     "2026-W52"
    ],
    "weeksSeen": 9,
-   "lastPagesAffected": 1,
+   "lastPagesAffected": 2,
    "lastAffectedPages": [
+    "https://data.healthcare.gov/cciio/ecp_form?faq=how+do+i+download+csv+files+in+excel%3F",
     "https://data.healthcare.gov/cciio/ecp_form"
    ]
   },
@@ -1069,9 +1096,14 @@
     "2026-W52"
    ],
    "weeksSeen": 11,
-   "lastPagesAffected": 1,
+   "lastPagesAffected": 6,
    "lastAffectedPages": [
-    "https://data.healthcare.gov/"
+    "https://data.healthcare.gov/?page=5",
+    "https://data.healthcare.gov/?page=3",
+    "https://data.healthcare.gov/?page=4",
+    "https://data.healthcare.gov/",
+    "https://data.healthcare.gov/home",
+    "https://data.healthcare.gov/?page=2"
    ]
   },
   "VS-3c632d31": {
