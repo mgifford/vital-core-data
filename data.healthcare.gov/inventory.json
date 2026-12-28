@@ -1,6 +1,6 @@
 {
  "domain": "data.healthcare.gov",
- "updatedAt": "2026-12-24T19:15:09.636Z",
+ "updatedAt": "2026-12-28T22:59:03.486Z",
  "pages": {
   "https://data.healthcare.gov/about": {
    "pageId": "10053c88778dc8b3",
@@ -27,15 +27,6 @@
    "status": 200,
    "axeViolations": 7,
    "alfaFailures": 48,
-   "hasIssues": true
-  },
-  "https://data.healthcare.gov/": {
-   "pageId": "3650c356d841a4ec",
-   "lastWeek": "2026-W52",
-   "lastScannedAt": "2026-12-21T10:25:23.530Z",
-   "status": 200,
-   "axeViolations": 7,
-   "alfaFailures": null,
    "hasIssues": true
   },
   "https://data.healthcare.gov/about/faq": {
@@ -10506,9 +10497,12 @@
   },
   "https://data.healthcare.gov/dataset/46925516-0fb4-4e60-b00d-b0d7f7ddc372?page=3": {
    "fixedAsOf": "2026-W52"
+  },
+  "https://data.healthcare.gov/": {
+   "fixedAsOf": "2026-W53"
   }
  },
- "cleanCount": 10402,
+ "cleanCount": 10405,
  "countedWeeks": [
   "2026-W29",
   "2026-W28",
@@ -10535,6 +10529,7 @@
   "2026-W49",
   "2026-W50",
   "2026-W51",
-  "2026-W52"
+  "2026-W52",
+  "2026-W53"
  ]
 }

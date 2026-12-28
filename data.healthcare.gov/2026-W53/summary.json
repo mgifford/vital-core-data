@@ -1,0 +1,332 @@
+{
+ "domain": "data.healthcare.gov",
+ "week": "2026-W53",
+ "generatedAt": "2026-12-28T22:59:02.448Z",
+ "pagesScanned": 8,
+ "pagesAudited": 0,
+ "coverage": {},
+ "performanceResources": null,
+ "blocked": {
+  "status": 403
+ },
+ "axe": {
+  "violationTotal": 0,
+  "pagesWithViolations": 0,
+  "pagesScanned": 0,
+  "medianViolations": null,
+  "context": null,
+  "element_evidence": null,
+  "rules": {}
+ },
+ "alfa": {
+  "failedTotal": 0,
+  "pagesWithFailures": 0,
+  "pagesScanned": 0,
+  "skippedPages": 0,
+  "skipped": [],
+  "medianFailures": null,
+  "element_evidence": null,
+  "rules": {}
+ },
+ "consensus": {
+  "uniqueIssues": 0,
+  "consensus": 0,
+  "axeOnly": 0,
+  "alfaOnly": 0,
+  "rawAxe": 0,
+  "rawAlfa": 0,
+  "byKey": {}
+ },
+ "regions": null,
+ "widgetGroups": null,
+ "sustainability": null,
+ "deprecatedHtml": null,
+ "resources": null,
+ "standards": null,
+ "resilience": null,
+ "security": null,
+ "publicInterest": null,
+ "plainLanguage": null,
+ "lighthouse": null,
+ "linkCheck": null,
+ "errorPages": [
+  {
+   "url": "https://data.healthcare.gov/dataset/i982-vm9r?page=2",
+   "status": 403
+  },
+  {
+   "url": "https://data.healthcare.gov/",
+   "status": 403
+  },
+  {
+   "url": "https://data.healthcare.gov/datasets?keyword%5B%5D=localhelp",
+   "status": 403
+  },
+  {
+   "url": "https://data.healthcare.gov/dataset/vf3k-stxb?page=176",
+   "status": 403
+  },
+  {
+   "url": "https://data.healthcare.gov/dataset/ci52-tugt?page=2",
+   "status": 403
+  }
+ ],
+ "tech": null,
+ "images": null,
+ "techFindings": null,
+ "thirdParty": null,
+ "componentClusters": {
+  "design_system": "none",
+  "design_system_label": "none",
+  "design_system_theme": null,
+  "template_page_threshold": 10,
+  "total_clusters": 0,
+  "clusters": [],
+  "top_actions": [],
+  "design_component_usage": [],
+  "page_component_usage": [],
+  "drift_page_count": 0,
+  "drift_pages": [],
+  "drift_clusters": []
+ },
+ "sharedComponents": null,
+ "componentGroups": null,
+ "pageFamilies": null,
+ "pagesAttempted": 5,
+ "pagesSucceeded": 0,
+ "access": {
+  "level": "blocked",
+  "audited": 0,
+  "attempted": 8,
+  "firewall": {
+   "pages": 5,
+   "challenges": 0,
+   "refusals": 5,
+   "statuses": {
+    "403": 5
+   },
+   "by": []
+  },
+  "robots": {
+   "rootBlocked": false,
+   "skipped": 0
+  },
+  "connection": null,
+  "errorStatuses": {},
+  "cooldown": {
+   "next_probe_week": "2027-W08",
+   "reason": "5 consecutive blocked responses"
+  }
+ },
+ "performanceCohort": {
+  "stable_pages": 1,
+  "stable_urls": [
+   "https://data.healthcare.gov/"
+  ],
+  "rotating_pages": 7,
+  "pages_scanned": 8,
+  "reasons": {
+   "homepage": 1
+  },
+  "note": "Stable pages are prioritised for matched-page trends; rotating pages are this week’s hash sample."
+ },
+ "performanceInvestigations": {
+  "schema_version": "performance-investigation/1",
+  "generated_from": "stored weekly summary; no live browser",
+  "rank_basis": "category evidence class, then sampled-page reach, then evidence-estimated savings; ties by stable ID",
+  "candidates": [],
+  "limitations": [
+   "Resource presence is correlation, not proof of a performance defect or ownership.",
+   "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
+   "No energy measurement or causal attribution is included."
+  ]
+ },
+ "comparison": {
+  "schema_version": "weekly-comparison/1",
+  "week": "2026-W53",
+  "previous_week": "2026-W52",
+  "coverage": {
+   "previous": {
+    "access_level": "ok",
+    "pages_attempted": 1704,
+    "pages_succeeded": 1689,
+    "pages_scanned": 2777,
+    "pages_audited": 1689,
+    "blocked_pages": 0,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 1689,
+     "alfa": 874,
+     "plain-language": 802,
+     "deprecated-html": 143,
+     "resources": 1689,
+     "standards": 846,
+     "security": 183,
+     "lighthouse": 167,
+     "sustainability": 169,
+     "tech": 185
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {
+     "404": 15
+    },
+    "connection_error": null
+   },
+   "current": {
+    "access_level": "blocked",
+    "pages_attempted": 5,
+    "pages_succeeded": 0,
+    "pages_scanned": 8,
+    "pages_audited": 0,
+    "blocked_pages": 5,
+    "robots_skipped": 0,
+    "engine_completed": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "engine_skipped": {
+     "axe": 0,
+     "alfa": 0,
+     "plain-language": 0,
+     "deprecated-html": 0,
+     "resources": 0,
+     "standards": 0,
+     "security": 0,
+     "lighthouse": 0,
+     "sustainability": 0,
+     "tech": 0
+    },
+    "skip_reasons": {},
+    "error_statuses": {},
+    "connection_error": null
+   },
+   "missing_urls": {
+    "count": 2769,
+    "sample": [
+     "https://data.healthcare.gov/dataset/brrf-yhzh?page=2",
+     "https://data.healthcare.gov/dataset/wrir-p5fi?page=3",
+     "https://data.healthcare.gov/ab-registration-completion-list?page=5",
+     "https://data.healthcare.gov/dataset/cuxs-34br?page=2",
+     "https://data.healthcare.gov/dataset/tfna-vz76?page=2",
+     "https://data.healthcare.gov/api/1/metastore/schemas/dataset/items/e68d9ef0-549c-4fec-a91b-781eb865c60e/docs",
+     "https://data.healthcare.gov/dataset/kcsx-yk8u?page=3",
+     "https://data.healthcare.gov/dataset/AB-Suspension-and-Termination-List/e8uy-7rnp/data?page=4",
+     "https://data.healthcare.gov/dataset/3edfe68f-b783-4e98-9120-20014dd0fe49?page=99937",
+     "https://data.healthcare.gov/dataset/3ddf85bc-f71b-4417-b271-410cbf9e0905?page=2489"
+    ]
+   },
+   "new_urls": 0
+  },
+  "engines": {
+   "axe": {
+    "status": "not_comparable",
+    "reason": "no_current_results",
+    "matched_pages": 0,
+    "previous_completed": 1689,
+    "current_completed": 0,
+    "previous_versions": [
+     "4.14.0"
+    ],
+    "current_versions": [],
+    "version_status": "unknown",
+    "metrics": null,
+    "rule_changes": null
+   },
+   "alfa": {
+    "status": "not_comparable",
+    "reason": "no_current_results",
+    "matched_pages": 0,
+    "previous_completed": 874,
+    "current_completed": 0,
+    "previous_versions": [
+     "0.117.0"
+    ],
+    "current_versions": [],
+    "version_status": "unknown",
+    "metrics": null,
+    "rule_changes": null
+   }
+  }
+ },
+ "evidenceCoverage": {
+  "basis": "findings",
+  "findings_total": 0,
+  "occurrences_stored": 0,
+  "element_evidence": {
+   "captured": 0,
+   "not_captured": 0,
+   "not_applicable": 0,
+   "unsupported_dom_boundary": 0,
+   "no_stored_examples": 0
+  },
+  "usable_locator": {
+   "captured": 0,
+   "unavailable": 0
+  },
+  "semantic_region": {
+   "captured": 0,
+   "no_containing_landmark": 0,
+   "unavailable": 0
+  },
+  "widget": {
+   "captured": 0,
+   "no_widget": 0,
+   "unavailable": 0
+  },
+  "component": {
+   "attributed": 0,
+   "unattributed": 0
+  },
+  "screenshot": {
+   "available": 0,
+   "unavailable": 0
+  },
+  "reproduction": {
+   "eligible": 0,
+   "unavailable": 0
+  },
+  "findings_with_detailed_evidence": 0,
+  "findings_without_detailed_evidence": 0,
+  "by_engine": {
+   "axe-core": {
+    "findings": 0,
+    "element_captured": 0,
+    "locator_captured": 0,
+    "reproduction_eligible": 0
+   },
+   "alfa": {
+    "findings": 0,
+    "element_captured": 0,
+    "locator_captured": 0,
+    "reproduction_eligible": 0
+   },
+   "deprecated-html": {
+    "findings": 0,
+    "element_captured": 0,
+    "locator_captured": 0,
+    "reproduction_eligible": 0
+   }
+  },
+  "notes": "Finding-level sample coverage. Counts are not element-occurrence totals; screenshots and page detail follow retention."
+ }
+}
